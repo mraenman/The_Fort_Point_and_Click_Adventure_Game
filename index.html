@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fort: a demo</title>
+<meta name="claude:search" content="A short point-and-click adventure game demo in the style of classic LucasArts games, set outside a moonlit fortress gate. The player walks the hero around the scene, chooses verbs such as Look at, Pick up, Use and Talk to, collects items, facts and regulations, and solves puzzles to get inside. Includes a notebook with tiered hints and a journal of every action.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400&family=Alegreya+Sans:wght@500;700&family=Alegreya+Sans+SC:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="game">
+  <header id="topbar">
+    <span id="title">The Fort</span>
+    <span id="topright">
+      <label id="relaxed-label"><input type="checkbox" id="relaxed"> Relaxed timing</label>
+      <button type="button" class="topbtn" id="notebook-btn">Notebook</button>
+      <button type="button" class="topbtn" id="ledger-btn">Ledger</button>
+      <button type="button" class="topbtn" id="save-btn">Save</button>
+      <button type="button" class="topbtn" id="menu-btn">Menu</button>
+    </span>
+  </header>
+
+  <!-- The lamplight filter: the warm copy of a figure near a lamp. More red, a little less
+       blue, slightly brighter: the same formula tools/make_warm.py once used to make files. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="warmlight" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="1.34 0 0 0 0.0549  0 1.04 0 0 0.0275  0 0 0.62 0 0  0 0 0 1 0"/>
+    </filter>
+  </svg>
+  <main id="stage">
+    <img id="bg" alt="">
+    <div id="scene"></div>
+    <svg id="actors" viewBox="0 0 960 540" aria-hidden="true"></svg>
+    <img id="fg" alt="">
+    <div id="fade"></div>
+    <div id="vision"></div>
+    <div id="speech"></div>
+    <div id="caption" class="hidden"></div>
+    <div id="toast" class="hidden"></div>
+    <div id="exits"></div>
+    <div id="overlay" class="hidden"></div>
+  </main>
+
+  <div id="sentence">Walk to</div>
+
+  <section id="bottom">
+    <div id="verbs"></div>
+    <div id="journal">
+      <div class="panel-head">Journal</div>
+      <div id="log" aria-live="polite"></div>
+    </div>
+    <div id="inventory">
+      <div id="tabs"></div>
+      <ul id="invlist"></ul>
+    </div>
+    <div id="dialogue" class="hidden"></div>
+  </section>
+</div>
+
+<!-- Load order matters: the engine first, then systems, then content, then the boot file. -->
+<script src="js/engine.js"></script>
+<script src="js/layers.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/edgar_frames.js"></script>
+<script src="js/edgar_frames_hand.js"></script>
+<script src="js/edgar_frames_brass.js"></script>
+<script src="js/edgar_sheets.js"></script>
+<script src="js/actor.js"></script>
+<script src="js/npc_art.js"></script>
+<script src="js/props_art.js"></script>
+<script src="js/beat2_art.js"></script>
+<script src="js/beat2_painted.js"></script>
+<script src="js/beat3c_art.js"></script>
+<script src="js/beat3b_art.js"></script>
+<script src="js/beat3_art.js"></script>
+<script src="js/npc_walk.js"></script>
+<script src="js/npc.js"></script>
+<script src="js/procedure.js"></script>
+<script src="js/defs.js"></script>
+<script src="js/deaths.js"></script>
+<script src="js/notebook.js"></script>
+<script src="js/notebook2.js"></script>
+<script src="js/notebook3.js"></script>
+<script src="js/notebook3c.js"></script>
+<script src="js/notebook3b.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/endings.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/scenes/gate.js"></script>
+<script src="js/scenes/lampline.js"></script>
+<script src="js/scenes/burial.js"></script>
+<script src="js/scenes/graves.js"></script>
+<script src="js/scenes/shed.js"></script>
+<script src="js/scenes/beat3.js"></script>
+<script src="js/scenes/beat3c.js"></script>
+<script src="js/scenes/dawn.js"></script>
+<script src="js/scenes/connect.js"></script>
+<script src="js/scenes/beat3b.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

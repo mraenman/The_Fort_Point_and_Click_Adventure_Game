@@ -1,0 +1,31 @@
+THE FORT: A DEMO
+Copyright (c) 2026 Aden Edey. All rights reserved.
+
+This repository holds a game demo set in the world of The Wolfkin's Daughter,
+a novella by Aden Edey.
+
+NO LICENCE IS GRANTED
+Except where this file says otherwise, all of the contents of this repository
+are the property of Aden Edey. This includes the story, the world,
+the characters, all text in the game, the art, the music made on a paid plan,
+the sound effects and the program code. No one may copy, distribute, change,
+perform, or make derived works from any part of it without written permission
+from Aden Edey.
+
+Access to this repository, or a fork of it on GitHub, does not grant any
+licence to use its contents. GitHub's Terms of Service allow other GitHub
+users to view and fork a public repository; they give no other rights.
+
+For permission, contact the owner of this repository on GitHub.
+
+EXCEPTIONS: PARTS NOT OWNED BY NATHAN RAYMOND RAE
+1. Music tracks 01_long_night.ogg, 03_pines.ogg and 11_procedure.ogg
+   (in assets/sound/music) were made on Suno's free plan. Suno, Inc. owns
+   them. They are in this game for non-commercial use only, under Suno's
+   Terms of Service. This file grants no rights to them.
+2. The fonts Alegreya, Alegreya Sans and Alegreya Sans SC, by Juan Pablo del
+   Peral (Huerta Tipografica), load from Google Fonts under the SIL Open Font
+   License 1.1. They are not part of this repository.
+
+CREDITS
+CREDITS.txt lists who made each part of the game and how.

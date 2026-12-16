@@ -1,0 +1,505 @@
+/* The Fort: layout and look.
+   Idea: an officer's field desk at night. Dark oak panels with brass lettering
+   frame the scene; the journal is a page of ruled paper, so each action reads
+   as its own entry. Lamp amber is the accent; ledger red marks the fort's record. */
+
+@property --vision {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 140%;
+}
+
+:root {
+  --bg: #0f0d0b;
+  --oak: #1e1813;
+  --oak-2: #2a221a;
+  --oak-line: #4a3b2a;
+  --brass: #c9a35f;
+  --brass-dim: #8c7146;
+  --paper: #e8dec5;
+  --paper-line: #c9b994;
+  --ink: #2a231a;
+  --ink-soft: #6b5a42;
+  --text: #e6dccb;
+  --muted: #9a8c77;
+  --amber: #f0b955;
+  --red: #b84a3e;
+  --green: #4d7a5a;
+  --serif: 'Alegreya', Georgia, serif;
+  --sans: 'Alegreya Sans', system-ui, sans-serif;
+  --caps: 'Alegreya Sans SC', 'Alegreya Sans', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+#game { max-width: 980px; margin: 0 auto; padding: 10px; }
+
+/* ---------- Top bar ---------- */
+#topbar { display: flex; justify-content: space-between; align-items: center; padding: 2px 2px 8px; }
+#title { font-family: var(--caps); font-size: 24px; letter-spacing: 0.06em; color: var(--brass); }
+#topright { display: flex; gap: 10px; align-items: center; font-size: 14px; color: var(--muted); }
+.topbtn {
+  background: var(--oak-2);
+  color: var(--brass);
+  border: 1px solid var(--oak-line);
+  border-radius: 5px;
+  padding: 5px 14px;
+  cursor: pointer;
+  font: 500 15px var(--caps);
+  letter-spacing: 0.04em;
+}
+.topbtn:hover { border-color: var(--brass-dim); }
+#ledger-btn.has-entries { color: #7a1c12; }
+#ledger-btn.pulse { animation: pulse 1.2s ease-in-out 3; }
+@keyframes pulse { 50% { box-shadow: 0 0 0 2px var(--red), 0 0 14px var(--red); } }
+
+/* ---------- Stage ---------- */
+#stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 2px solid var(--oak-line);
+  border-radius: 6px 6px 0 0;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px #000;
+}
+/* Layers, back to front: background image, scene (hotspots and changing sprites),
+   Edgar, foreground image. Only the scene layer takes clicks. */
+#bg, #scene, .scene-layer, #scene svg, #actors, #fg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#bg, #fg { object-fit: fill; pointer-events: none; user-select: none; }
+#fg[src=""], #fg:not([src]) { display: none; }
+#actors { pointer-events: none; }
+/* The cut to black on a change of scene. js/layers.js fades it out. */
+#fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
+#stage.stunned #bg, #stage.stunned #scene, #stage.stunned #actors, #stage.stunned #fg { filter: blur(3px) brightness(0.7) saturate(0.4); }
+#bg, #scene, #actors, #fg { transition: filter 0.6s; }
+
+/* No hover effect on the drawing itself: CSS filters on SVG parts draw badly in some
+   browsers and can make a sprite vanish. The sentence line names what is under the pointer. */
+.hs { cursor: pointer; }
+.hs-window { animation: flicker 0.5s ease-in-out infinite alternate; }
+@keyframes flicker { to { opacity: 0.55; } }
+/* The way out of the Procedure: a pale ring round the escape, and a pulsing Use button. */
+.window-cue { animation: cuepulse 1.1s ease-in-out infinite alternate; pointer-events: none; }
+@keyframes cuepulse { from { opacity: 0.2; } to { opacity: 0.9; } }
+.verb.cue { animation: verbcue 0.9s ease-in-out infinite alternate; }
+@keyframes verbcue { to { box-shadow: 0 0 0 2px #a8d8c8, 0 0 14px #a8d8c8; color: #e8fff6; } }
+
+/* Edgar's walk and pose are drawn by actor.js with SVG transform attributes, not CSS,
+   because CSS transforms on SVG parts behave differently from browser to browser. */
+
+/* The closing lamplight during the Procedure. */
+#vision {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 62%, transparent var(--vision), rgba(0, 0, 0, 0.97) calc(var(--vision) + 10%));
+  transition: --vision 1.4s ease-in-out;
+}
+
+/* Lines spoken over a speaker's head, in the LucasArts manner. */
+#speech { position: absolute; inset: 0; pointer-events: none; }
+.bubble {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  max-width: 44%;
+  width: max-content;
+  text-align: center;
+  font: 700 18px/1.25 var(--sans);
+  pointer-events: auto;
+  cursor: pointer;
+  text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000, 0 2px 0 #000, 0 -2px 0 #000, 2px 0 0 #000, -2px 0 0 #000;
+}
+
+/* The narrator's caption, for the dry voice of the novella. */
+#caption {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(78%, 680px);
+  background: rgba(14, 12, 10, 0.86);
+  border: 1px solid var(--oak-line);
+  border-radius: 6px;
+  padding: 10px 16px;
+  font: italic 17px/1.45 var(--serif);
+  color: #efe6d2;
+  text-align: center;
+  cursor: pointer;
+}
+#caption.spoken { font-style: normal; color: var(--amber); }
+#caption.hidden { display: none; }
+#caption.low { top: auto; bottom: 12px; }
+
+#toast {
+  position: absolute;
+  right: 12px;
+  bottom: 58px;
+  padding: 6px 14px;
+  border-radius: 5px;
+  font: 500 15px var(--sans);
+  background: rgba(18, 26, 20, 0.92);
+  border: 1px solid var(--green);
+  color: #b9dcc2;
+  pointer-events: none;
+}
+#toast.sys { background: rgba(38, 16, 14, 0.92); border-color: var(--red); color: #f0b3aa; }
+#toast.hidden { display: none; }
+
+#exits { position: absolute; inset: 0; pointer-events: none; }
+.exit {
+  position: absolute;
+  bottom: 14px;
+  pointer-events: auto;
+  background: rgba(20, 16, 12, 0.8);
+  color: var(--brass);
+  border: 1px solid var(--oak-line);
+  border-radius: 5px;
+  padding: 5px 12px;
+  font: 500 15px var(--caps);
+  cursor: pointer;
+}
+.exit.left { left: 12px; }
+.exit.right { right: 12px; }
+.exit.upper { bottom: 52px; }
+.exit.top { bottom: 92px; }
+.exit:hover { border-color: var(--brass); }
+
+/* ---------- The sentence line ---------- */
+#sentence {
+  background: var(--oak);
+  border: 2px solid var(--oak-line);
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  padding: 6px 12px;
+  text-align: center;
+  font: 500 18px var(--caps);
+  letter-spacing: 0.03em;
+  color: var(--brass);
+  min-height: 36px;
+}
+
+/* ---------- Overlay: title, death, end, ledger, notebook ---------- */
+#overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 7, 6, 0.93);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 5;
+  overflow-y: auto;
+}
+#overlay.hidden { display: none; }
+.card { max-width: 580px; text-align: center; font-family: var(--serif); line-height: 1.55; margin: auto; }
+.card h1 { font: 500 34px var(--caps); margin: 0 0 4px; letter-spacing: 0.05em; color: var(--brass); }
+.card h2 { font: 500 15px var(--sans); color: var(--muted); margin: 0 0 16px; }
+.card h3 { font: 500 15px var(--caps); letter-spacing: 0.08em; color: var(--brass-dim); margin: 16px 0 6px; border-bottom: 1px solid var(--oak-line); padding-bottom: 4px; }
+.card p { margin: 0 0 12px; font-size: 17px; }
+.card p.muted { color: var(--muted); font-style: italic; font-size: 15px; }
+.card ul { margin: 0; padding-left: 20px; }
+.card li { margin-bottom: 6px; font-size: 16px; }
+.card .footer { color: var(--muted); font: 14px var(--sans); margin-top: 14px; }
+.card.death h1 { color: #e8a093; }
+.card.ledger, .card.notebook { text-align: left; }
+.card.ledger .entry { border-left: 2px solid var(--red); padding-left: 12px; margin-bottom: 12px; font-size: 16px; }
+.card .buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+.card button { font: 700 16px var(--sans); padding: 0 30px; }
+
+/* ---------- Bottom panel ---------- */
+#bottom {
+  position: relative;
+  display: grid;
+  grid-template-columns: 262px 1fr 250px;
+  gap: 10px;
+  margin-top: 10px;
+  height: 230px;
+}
+
+#verbs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 8px 6px;
+  background: var(--oak);
+  border: 2px solid var(--oak-line);
+  border-radius: 6px;
+  padding: 8px;
+  align-content: center;
+  height: max-content;
+}
+/* Brass plates (assets/ui, tools/cut_ui.py). The plate is drawn by a pseudo-element as a
+   nine-slice border, so the notched ends and screws keep their shape at any width. Every
+   plate is 36px high, so the ends scale the same way everywhere. The words are engraved:
+   dark ink with a thin light edge under it. */
+.verb, .card button, .topbtn {
+  position: relative;
+  z-index: 0;
+  height: 36px;
+  background: none;
+  border: none;
+  padding: 0 24px;
+  color: #2b1d0c;
+  text-shadow: 0 1px 0 rgba(255, 236, 186, 0.45);
+  cursor: pointer;
+}
+.verb::before, .card button::before, .topbtn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-style: solid;
+  border-width: 11.5px 27px;
+  border-image: url('../assets/ui/plate_normal.webp') 30 70 fill / 11.5px 27px stretch;
+}
+.verb:hover:not(:disabled)::before, .card button:hover:not(:disabled)::before, .topbtn:hover::before { filter: brightness(1.15); }
+/* Pressed: the chosen verb, and a plate while it is held down. */
+.verb.active::before, .verb:active:not(:disabled)::before, .card button:active:not(:disabled)::before, .topbtn:active::before {
+  border-image-source: url('../assets/ui/plate_pressed.webp');
+}
+.verb.active, .verb:active:not(:disabled), .card button:active:not(:disabled), .topbtn:active {
+  color: #ffe2a3;
+  text-shadow: 0 1px 2px #1c1206;
+}
+/* Disabled: the rusted plate. */
+.verb:disabled::before, .card button:disabled::before { border-image-source: url('../assets/ui/plate_disabled.webp'); }
+.verb:disabled, .card button:disabled { color: #4b3f31; text-shadow: none; cursor: not-allowed; }
+.verb:disabled { text-decoration: line-through; }
+.verb { font: 700 15px var(--caps); letter-spacing: 0.03em; padding: 0 16px; white-space: nowrap; }
+.verb-voice { color: #3e2150; }
+.verb-voice.active { color: #f0d4ff; }
+
+/* The journal: ruled paper, one entry per action. */
+#journal {
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  border: 2px solid var(--oak-line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.panel-head {
+  background: url('../assets/ui/paper.jpg') 0 0 / 320px 320px;
+  font: 700 13px var(--caps);
+  letter-spacing: 0.1em;
+  color: var(--ink-soft);
+  padding: 5px 12px 4px;
+  border-bottom: 2px solid var(--paper-line);
+}
+#log {
+  flex: 1;
+  background: url('../assets/ui/paper.jpg') 0 0 / 320px 320px;
+  overflow-y: auto;
+  padding: 4px 12px 10px;
+  font: 16px/1.45 var(--serif);
+  color: var(--ink);
+}
+#log p { margin: 0 0 5px; }
+#log p.action {
+  font: 700 13px var(--caps);
+  letter-spacing: 0.07em;
+  color: #8a5c22;
+  border-top: 1px solid var(--paper-line);
+  margin-top: 10px;
+  padding-top: 7px;
+}
+#log p.action:first-child { border-top: none; margin-top: 4px; }
+#log p.action::before { content: '\25B8\00A0'; }
+#log p.narr { font-style: italic; }
+#log .who { font: 700 13px var(--caps); letter-spacing: 0.05em; color: #8a5c22; margin-right: 6px; }
+#log .who.edgar { color: #2f5d73; }
+#log .who.shegra { color: #2e6a4a; }
+#log p.gain { font: 500 14px var(--sans); color: #2e6a4a; }
+#log p.sys { font: 500 14px var(--sans); color: #a33a2e; }
+
+#inventory {
+  background: var(--oak);
+  border: 2px solid var(--oak-line);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+/* Brass index tabs, drawn the same way as the plates (nine-slice, 30px high). */
+#tabs { display: flex; gap: 2px; padding: 6px 4px 0; border-bottom: 2px solid var(--brass-dim); }
+.tab {
+  position: relative;
+  z-index: 0;
+  flex: 1;
+  height: 30px;
+  background: none;
+  border: none;
+  padding: 8px 0 0;
+  color: #d7c7a6;
+  text-shadow: 0 1px 1px #120c05;
+  font: 700 12px var(--caps);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.tab::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-style: solid;
+  border-width: 8px 13px 7px;
+  border-image: url('../assets/ui/tab_inactive.webp') 20 58 18 fill / 8px 13px 7px stretch;
+}
+.tab:hover::before { filter: brightness(1.15); }
+.tab.active { color: #2b1d0c; text-shadow: 0 1px 0 rgba(255, 236, 186, 0.45); }
+.tab.active::before { border-image-source: url('../assets/ui/tab_active.webp'); }
+#invlist { list-style: none; margin: 0; padding: 6px; overflow-y: auto; flex: 1; }
+#invlist li { padding: 5px 8px; border-radius: 4px; font-size: 15px; cursor: pointer; color: var(--text); }
+#invlist li:hover { background: var(--oak-2); }
+#invlist li.held { background: #3a2d1d; color: var(--amber); }
+#invlist li.empty { color: var(--muted); cursor: default; font-style: italic; }
+
+/* Dialogue takes the whole bottom panel, with the latest lines on the left. */
+#dialogue {
+  position: absolute;
+  inset: 0;
+  background: var(--oak);
+  border: 2px solid var(--brass-dim);
+  border-radius: 6px;
+  padding: 10px 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+#dialogue.hidden { display: none; }
+#dialogue .dlog { overflow-y: auto; background: var(--paper) url('../assets/ui/paper.jpg') 0 0 / 320px 320px; color: var(--ink); border-radius: 4px; padding: 8px 10px; font: 15px/1.45 var(--serif); }
+#dialogue .dlog p { margin: 0 0 5px; }
+#dialogue .dlog p.action { font: 700 12px var(--caps); color: #8a5c22; border-top: 1px solid var(--paper-line); padding-top: 5px; }
+#dialogue .dlog p.narr { font-style: italic; }
+#dialogue .dlog .who { font: 700 12px var(--caps); color: #8a5c22; margin-right: 6px; }
+#dialogue .dlog .who.edgar { color: #2f5d73; }
+#dialogue .choices { display: flex; flex-direction: column; gap: 6px; overflow-y: auto; }
+#dialogue .choices .head { font: 500 14px var(--caps); letter-spacing: 0.06em; color: var(--brass); }
+#dialogue .choices .listening { color: var(--muted); font-style: italic; font-size: 15px; }
+#dialogue .choices button {
+  background: var(--oak-2);
+  color: var(--text);
+  border: 1px solid var(--oak-line);
+  border-radius: 5px;
+  padding: 7px 10px;
+  text-align: left;
+  font: 500 15px var(--sans);
+  cursor: pointer;
+}
+#dialogue .choices button:hover { border-color: var(--brass); color: var(--amber); }
+
+body.procedure #journal, body.procedure #inventory, body.procedure #verbs { border-color: #6a2a22; }
+
+@media (max-width: 760px) {
+  #bottom { grid-template-columns: 1fr; height: auto; }
+  #journal { height: 200px; }
+  #inventory { height: 160px; }
+  #dialogue { position: fixed; inset: auto 0 0 0; height: 60vh; grid-template-columns: 1fr; }
+  .bubble { font-size: 15px; max-width: 60%; }
+  #caption { font-size: 15px; }
+}
+
+/* Beat 3: the shriving flame flickers. */
+.b3-flame { animation: b3flick 0.35s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes b3flick { to { transform: scale(0.92, 1.08); } }
+
+/* The endings list: left-aligned, like the notebook. */
+.card.endings { text-align: left; }
+.card.endings h1, .card.endings h2 { text-align: center; }
+.card.title .buttons { flex-direction: column; align-items: center; }
+
+/* The opening slides (js/menu.js): the picture fills the stage, and the paragraph sits on a
+   dark band over its bottom edge (the prompts keep that part of each picture quiet). */
+#slides {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  background: #070605;
+  cursor: pointer;
+  transition: opacity 0.4s;
+  overflow: hidden;
+}
+#slides.out { opacity: 0; }
+#slides .slide-pic {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.26s;
+}
+#slides.turning .slide-pic, #slides.turning .slide-band { opacity: 0; }
+#slides .slide-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#slides .slide-standin {
+  width: 72%;
+  aspect-ratio: 16 / 9;
+  max-height: 70%;
+  margin-bottom: 18%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--oak-line);
+  background: radial-gradient(circle at 50% 40%, #2a2420, #0c0a09);
+  color: var(--muted);
+  font: italic 15px var(--serif);
+  text-align: center;
+  padding: 20px;
+}
+#slides .slide-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 46px 60px 10px;
+  background: linear-gradient(to bottom, rgba(7, 6, 5, 0) 0, rgba(7, 6, 5, 0.82) 38px, rgba(7, 6, 5, 0.9) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: opacity 0.26s;
+}
+#slides .slide-text {
+  max-width: 760px;
+  margin: 0 0 6px;
+  font: 18px/1.5 var(--serif);
+  color: var(--text);
+  text-align: center;
+  text-shadow: 0 1px 3px #000;
+}
+#slides .slide-foot { width: 100%; max-width: 760px; display: flex; justify-content: space-between; font: 13px var(--sans); color: var(--muted); }
+#slides .slide-skip { position: absolute; top: 12px; right: 14px; font: 700 14px var(--caps); }
+
+.card .end-list { list-style: none; padding-left: 0; }
+.card .end-list li { display: flex; align-items: baseline; gap: 12px; padding: 3px 0; border-bottom: 1px dotted var(--oak-line); }
+.card .end-list li.found { color: var(--brass); font-style: italic; }
+.card .end-list li.missed span:first-child { color: var(--muted); letter-spacing: 0.3em; }
+.card .end-list .hint { color: var(--muted); font-style: italic; font-size: 15px; }
+.card .end-list .hint-btn { all: unset; cursor: pointer; font: 700 13px var(--sans); color: var(--brass-dim); border: 1px solid var(--oak-line); border-radius: 3px; padding: 0 8px; }
+.card .end-list .hint-btn::before { content: none; }
+.card .end-list .hint-btn:hover { color: var(--brass); }
+
+/* The game menu (js/menu.js): one column of plates. */
+.card.menu .buttons { flex-direction: column; align-items: center; }
+.card.menu .buttons button { min-width: 240px; }
+
+/* The voice, once spent (js/engine.js): still visible, plainly used up. */
+.verb-voice.spent { opacity: 0.45; filter: grayscale(0.8); text-decoration: line-through; }
+
+/* Sliders on a card (the Sound card): name, slider, percent. */
+.card .slider { display: grid; grid-template-columns: 150px 1fr 52px; align-items: center; gap: 12px; margin: 10px auto; max-width: 440px; font: 500 16px var(--sans); }
+.card .slider-name { text-align: left; color: var(--brass); }
+.card .slider-value { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.card .slider input[type=range] { width: 100%; accent-color: #c9a45a; cursor: pointer; }

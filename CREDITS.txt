@@ -1,0 +1,62 @@
+THE FORT: A DEMO
+Set in the world of The Wolfkin's Daughter.
+Credits, December 15, 2026.
+
+
+STORY CONCEPT
+  Aden Edey. The world, the story and the characters come from his
+  unpublished novella "The Wolfkin's Daughter."
+
+WRITING
+  Aden Edey
+
+GAME DESIGN
+  Aden Edey and Claude (Anthropic).
+
+ART
+  Aden Edey, made with ChatGPT image generation (OpenAI).
+
+MUSIC
+  Aden Edey, made with Suno. Music prompts: Claude (Anthropic).
+  The plan in use when each track was made decides its licence:
+    - Suno free plan: Suno owns the track, and it may be used for
+      non-commercial purposes only.
+    - Suno Pro plan: commercial use is allowed.
+
+  File (assets/sound/music/)   Plays at                       Suno plan
+  01_long_night.ogg            The title menu                  Free (non-commercial)
+  02_gate.ogg                  The gate, road, lamp line       Pro
+  03_pines.ogg                 The treeline                    Free (non-commercial)
+  04_vigil.ogg                 The burial ground, old graves   Pro
+  05_shelves.ogg               The Keeper's shed, ossuary      Pro
+  06_grey_road.ogg             The road and gate at dawn       Pro
+  07_pen.ogg                   The pen and the tent            Pro
+  08_day_sentry.ogg            Beat 3B                         Pro
+  09_round_the_wall.ogg        Beat 3C                         Pro
+  10_shegra.ogg                While Shegra is on screen       Pro
+  11_procedure.ogg             The Doctrine Procedure          Free (non-commercial)
+  12_inside.ogg                The closing pictures            Pro
+
+  Track 1 is "The Heartbeat of the Frame", track 3 is "Unresolved Hold",
+  track 11 is "Tightening Frame", and track 12 is "The Final Held Note".
+
+  BEFORE ANY COMMERCIAL RELEASE: make tracks 1, 3 and 11 again on a paid
+  plan, or replace them. A later subscription does not change the licence of
+  a track that was made on the free plan.
+
+SOUND EFFECTS
+  All 47 sound effects (56 files) were made with code
+  for this game, in tools/make_sfx.py. They use no recorded or licensed
+  sounds.
+
+PROGRAMMING
+  Aden Edey, with assistance from Claude (Anthropic).
+
+TESTING
+  Playtesting: Nathan Raymond Rae.
+  Automated tests: Claude (Anthropic), in the tests folder.
+
+FONTS
+  Alegreya, Alegreya Sans and Alegreya Sans SC, by Juan Pablo del Peral
+  (Huerta Tipografica). SIL Open Font License 1.1. The game loads them from
+  Google Fonts; with no internet connection, the browser uses its own fonts.

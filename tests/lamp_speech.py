@@ -1,0 +1,9 @@
+import time
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    b=p.chromium.launch(); page=b.new_page(viewport={'width':1000,'height':860})
+    page.goto('file:///home/claude/fort/index.html'); page.click('text=New game'); page.click('.slide-skip'); time.sleep(0.5); time.sleep(0.5)
+    page.evaluate("() => { let n=0; while (Fort.ui.talking && n<300){Fort.skipLine();n++;} }")
+    page.evaluate("""() => { Fort.state.scene='lampline'; Fort.state.flags.seenLamp4=true; Fort.state.edgar.x=470; Fort.state.edgar.y=362; Fort.state.edgar.face='left'; Fort.render(); Fort.Actor.place();
+      Fort.say('Edgar.', 'Shegra'); }""")
+    time.sleep(0.6); page.locator('#stage').screenshot(path='/home/claude/tests/lamp_speech.png')

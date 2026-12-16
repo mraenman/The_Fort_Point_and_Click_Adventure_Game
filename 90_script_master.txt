@@ -1,0 +1,2199 @@
+THE FORT: MASTER SCRIPT
+
+Each line is shown as the player reads it. A name in capitals is a speaker. LOOK is what
+Edgar sees when he looks at something, CHOICE a dialogue choice, CARD the text of a death
+or end card, AIM a goal in Edgar's notebook (the lines under it are its hints, from a
+nudge to the answer). [NAME] is a name the game fills in. Lines without a label are
+narration. Some lines are alternatives: only one
+of them plays, depending on what the player has done.
+
+
+==============================================================================
+OPENING SLIDES
+==============================================================================
+[Picture: Edgar Rayman in his own clothes: top hat, long black coat, gas mask, lantern]
+
+No living soul remembers a true day. Under the long night, Edgar Rayman trades in secrets. The Doctrine prefers shorter names for him: fugitive, heretic, murderer.
+[Picture: Burrow: the clockmaker Michael Hellerman, and Sasha half in shadow]
+
+In the town of Burrow, his old friend Michael Hellerman, a clockmaker, asked a favour. His daughter Sasha had begun to change, just as her mother Margaret had before vanishing into the wilds. In a Doctrine town, a wolfkin child does not reach adulthood. Michael offered a train pass and a letter for Margaret. Edgar took the work.
+[Picture: Riders in the dark, and something tearing itself out of Edgar]
+
+Soldiers caught them before they could clear the town. Edgar called on the Shadow Lords, and something tore loose from under his ribs to answer. Once, his voice can unmake a man. Every word leaves less of Edgar behind.
+[Picture: The riverbank: soldiers at the treeline, Edgar charging them bare-handed]
+
+More soldiers cornered them on a riverbank. The water had taken Edgar's mask and everything he carried. He told Sasha to run and threw himself bare-handed at five rifles. Sasha took a bullet in the leg before she reached the trees.
+[Picture: A cell: Edgar shackled, a rod across his mouth, Rundle in the doorway]
+
+Edgar woke in a fort cell with an iron bit locked between his teeth. Commander Lionel Rundle stood in the doorway and read out the names of the dead outside Burrow. Sasha would serve as bait to draw her mother's clan into a slaughter. Edgar would ride to Harrowdon in a nailed coffin, to stand trial and hang.
+[Picture: The convoy on the road, and the wolfkin coming out of the dark]
+
+The wolfkin hit the convoy on the road. Margaret pried the bit from Edgar's jaws. Sasha went home with her mother.
+[Picture: The fort on the horizon, its lamps amber, a lone figure on the road]
+
+Edgar turns south again, back toward the fort. His gear is locked inside. So are a map that will wipe out a clan, a letter that will hang a clockmaker, and the commander holding both.
+[Picture: Edgar at the treeline in a dead soldier's greatcoat and gas mask]
+
+He wears a dead soldier's coat, a dead soldier's mask, and a dead soldier's name: Private Morrow. The plan is to get inside. That is the whole plan.
+
+==============================================================================
+BEAT 1: THE GATE
+==============================================================================
+Edgar opens his mouth. What tears loose from under his ribs is not language and never was. The cost hits him all at once.
+[victim()] has no time to turn. Something crosses the mud between them in less than a breath: wet iron, bone, a sound with no name. Then the post is empty.
+Edgar drops to one knee in the mire. His vision swims. The alarm bell reaches him before the ground does.
+SAYS: Lamps on the gate. Doctrine Procedure for the Shadow-Bound. Step one. Identify.
+Shutters snap open along the parapet. One beam after another locks onto the same coat.
+SAYS: Step two. Restrain.
+The postern bangs open. Two soldiers sprint out with irons. The first loses his footing in the mud; his lantern skids across the stones and dies. Between the gate lamp and the next post, a wedge of clean black opens.
+SAYS: Step three. Charges. Murder of [victim()] on duty. Consort with the Shadow. Unauthorised display of a defunct company patch. All three will be entered.
+Iron bites his wrists and locks shut.
+He can no longer use anything.
+SAYS: Step four. Silence the voice.
+They bring the bit. Cold iron, patient and familiar. It presses between his teeth and latches behind his skull, just as it did in the cell.
+He can no longer talk.
+SAYS: Step five. Enter the name in the ledger.
+A clerk on the parapet opens a bound book. Edgar hears the nib scratch. "Name?" the clerk calls. "Unknown," the officer replies. "Enter 'unknown, shadow-bound.' The Doctrine will know which one."
+He can no longer take anything.
+SAYS: Step six. Sentence. By the Doctrine, and by standing order of the Commander: death, immediate, by lamp and rope.
+Nobody hurries. Hurrying looks like doubt.
+SAYS: Step seven. Execute.
+Hands hook under his arms. Above the gate hangs a supply beam and pulley, rope already threaded. The Doctrine does not waste hardware.
+The lamps have slipped. The dark is close. He can still reach it.
+Someone strikes a match and relights the dropped lantern, by regulation. The dark closes.
+They hang him from the supply beam above the gate he never crossed. The clerk notes the hour. [officer()] confirms every lamp on the line is still burning and signs the margin.  The ledger records one shadow-bound man, name unknown, disposed of according to procedure. Nothing else is entered. Nothing else is required.
+The gate, fourth bell. [dead], murdered on duty by an unknown man wearing Captain Vinson's company patch. Subject is shadow-bound. Entered the dark at the wall foot and did not emerge on our side. Sweep found nothing. Signed, [who].
+Edgar throws himself sideways before the irons close. He runs along the wall foot with the dark shut over him like river ice, past lamp three, into the black past lamp four.
+She is already there, as if she waited on this exact patch of mud for years and he kept her only a minute. Shegra smiles, unhurried.
+He pushes past her. Something inside him tears loose and stays behind, clean and sudden as a pulled tooth.
+Behind him, the fort's lanterns comb the empty road. Ahead, the wall runs on into the dark. The gate will not open for a man in Vinson's patch now. He will have to find another way round.
+Something in Edgar has changed. It will not change back.
+The lamp line runs on along the wall, into the dark. Round the wall, on the left.
+N: Halt! Password. And keep your hands in the lamplight. Shadow-bound's loose out here tonight, and I'm not dying over a regulation.
+N: Password, or turn around. Those are your two options. Sergeant's orders.
+CHOICE: I'm Captain Vinson's courier. Urgent dispatches.
+N: Couriers give the password. Urgent ones too. [surname(P)] says urgency's the first thing a spy fakes.
+Edgar hates it when a sergeant makes sense.
+CHOICE: I've forgotten the password.
+N: Then you're staying on that side of the gate.
+EDGAR: Couldn't you jog my memory?
+N: Telling you the password is the one thing they'll flog me for doing with the password.
+N: [surname(P)] changes it every bell. Verse of the Day. Says a faithful man always knows the verse.
+N: Haven't known a verse since I was nine. Used to check the board, till some clerk glued a ghoul notice right over it. Tear down a posted notice and it's a flogging. So now nobody knows the password. Least of all me.
+EDGAR: Then how do you check it?
+N: I listen for confidence.
+CHOICE: "The lamp that is tended does not fail."
+N: Right. Thank the Doctrine. You're my relief, then.
+N: [surname(P)] said my relief'd know the verse, since nobody else bothers. Here.
+[N] shoves his lantern and a folded sheet of orders into Edgar's chest.
+N: Lamps stay lit every bell. [surname(P)] counts 'em. Counted twice tonight and cuffed me both times. Good luck.
+Two knocks. The gate opens the width of a shoulder and shuts again. Inside, a timber bar drops home.
+Edgar stands in the mud, holding the lantern of the man whose job was to keep him out.
+EDGAR: Wait. No, no. I gave the password. The password is for going in.
+Not if you're relief. Read your orders.
+D: Gate sentry. Manifest for the burial ground. Seven dead, Captain Vinson's convoy. Sign it.
+CHOICE: Sign the manifest.
+CHOICE: Why seven coffins? I count six bodies.
+D: The manifest says seven. The road yielded six. The manifest is not in error.
+EDGAR: So the road is.
+D: Now you understand the service. The seventh rides empty to match the count.
+CHOICE: Who's the seventh?
+D: One of Vinson's. Missing, presumed. The clan took the body. Oddly, they took his coat as well. The clan does not wear coats.
+Edgar develops a sudden interest in the horse.
+CHOICE: Is the cart going inside?
+D: No dead pass the walls. Ordinance of the Ghoul, Article 1. They go to the burial ground and burn before the next bell.
+The one cart that might have rolled past the gate is forbidden by law to touch it.
+CHOICE: I need oil for the lamp line.
+D: Sign the manifest first. I do not issue oil to men who do not exist on paper.
+D: Pyre oil is for the pyre.
+Standing order four: the sentry signs every manifest that passes the gate. It does not specify whose name.
+Edgar signs "Pte. Morrow" in a loose, unhurried hand. No nerves, no tremor.
+D: Vinson's company is dead.
+[D] holds his gaze a beat too long, then tears a carbon sheet from the manifest and holds it down.
+D: Then you will want to see them off.
+Signed in full
+TITLE: Signed in full
+[D] follows the Procedure for a wanted man who identifies himself. It is a brief Procedure, having never been tested before. Edgar is in a cell within the hour, and back on a cart by morning.  The manifest travels to Harrowdon as evidence: the only confession in Doctrine archives executed on a burial form. The clerks pass it around. Commander Rundle has it framed.
+Return to before the signature
+Edgar signs "Edgar Rayman" cleanly and without thinking. Twenty years of muscle memory, and nobody briefed his wrist.
+He stares at the ink. The ink stares back.
+[D] reads it a second time, slowly, checking the letters like an audit.
+D: Edgar Rayman. That name is on the Commander's list. In three jurisdictions.
+That is three explanations. The Procedure requires one, and requires it to be true.
+His hand moves to the bell rope on the cart.
+Explain the signature
+CHOICE: It's a common name.
+D: There are four Raymans on the Commander's list. One of them is an Edgar. He wears a gas mask.
+Behind the glass lenses, Edgar's face goes very warm.
+CHOICE: I'm his cousin. Edwin. We share a signature to save ink.
+D: You wrote Edgar.
+EDGAR: Family name. Terrible at weddings.
+CHOICE: I signed on his behalf. As a courtesy. He's very busy.
+D: Busy doing what?
+EDGAR: Being hunted, mostly.
+The corporal's pen stops moving.
+CHOICE: That's not an R. It's an M. The ink ran.
+Before the corporal can object, Edgar takes the nib back and helps the ink along. "Rayman" vanishes into a wet smear. Out of the smear, through sheer nerve, emerges "Morrow."
+D: A corrected signature must be initialled.
+Edgar adds "E. M." beside it.
+[D] looks at the smudge, then at Edgar, then inward at the rulebook. A corrected, initialled signature is valid. The regulations leave him no choice.
+CHOICE: Yes. That Edgar Rayman.
+D: Thank you. That is very helpful. Most of them lie.
+He reaches for the bell rope without haste, filing the arrest before he rings it.
+Edgar signs "Pte. [H]." It was the last name he heard, and his hand grabbed it first.
+went inside. I heard him complaining through the gate. You are not [H].
+D: Stop. I have no form for any of that. Strike it through, initial the strike, and sign again. Correctly.
+Edgar draws a neat line through the name. First mistake tonight fixed without bloodshed.
+CHOICE: There are two [H]s. I'm the other one.
+EDGAR: The worse one.
+D: The muster roll lists one [H].
+EDGAR: They always leave me off. Sore point in the family.
+CHOICE: [H] asked me to sign for him. He's got a condition.
+EDGAR: Cramp. Of the signing hand. Comes on at night. Like wolves.
+D: Then he may sign with his off hand. The regulations permit it. I wrote to ask.
+CHOICE: It's a tribute. To his service.
+D: He has served eleven months.
+EDGAR: And what a moving eleven months they've been.
+CHOICE: "[H]" is a rank. In Vinson's company.
+EDGAR: Captain Vinson brought it in near the end. Never caught on. Not much did, near the end.
+[D] climbs down, crosses to the gate, and raps twice.
+D: Are you [H]?
+Since birth. Why?
+[D] climbs back onto the box. He has all night and a clause for every minute of it.
+D: Then who are you?
+Who are you?
+CHOICE: Morrow. Private Morrow. I panicked.
+D: Strike it through. Initial the strike. Sign again. Correctly.
+The name is out before he can bite it back. Neither of them moves.
+D: Thank you. That is very helpful.
+CHOICE: Standing order three: every lamp lit at every bell. The sergeant counts them.
+[D] goes still. Behind his eyes, drawers slide open, cross-reference, and hit metal.
+D: The lamp rule is a Standing Order. The pyre rule is a Procedure. A Standing Order outranks a Procedure.
+He unties one tin flask from the cask and holds it out without letting go.
+D: One flask. Sign for it.
+D: As whoever you are.
+Edgar signs "Morrow" without hesitation. It comes easier now, which is a bad sign.
+D: The Procedure has no section for "please." I have checked.
+S: Twelve lamps. Twelve lit. Correct.
+His eyes drop to Edgar's shoulder and stay there.
+S: That is Captain Vinson's patch.
+CHOICE: It was a gift.
+S: From a dead company.
+EDGAR: They were done with it.
+S: Explain the patch, Private, or I explain the cells.
+S: The one on your shoulder. The one I am looking at. The one I am about to write down.
+CHOICE: I'm Captain Vinson's courier.
+S: Vinson is dead.
+EDGAR: I know. I'm... grieving.
+S: Standing order two. A dead officer's men escort his dead.
+He turns to the cart.
+S: This one walks with you, Corporal.
+He signed the manifest as Rayman, Sergeant, then corrected it to Morrow.
+He signed the manifest as
+, Sergeant, then corrected it to Morrow.
+He signed the manifest as Morrow, Sergeant.
+Rayman. There is a Rayman on the Commander's list.
+Corrected and initialled, Sergeant.
+Then it is valid.
+Then Morrow walks. Burial ground's a mile east. Stand vigil till the pyre burns out. After that, come back to this gate and give the password like a faithful man.
+Edgar opens his mouth, weighs every answer he has left, and shuts it.
+The wheels creak east, away from the fort. Edgar falls in beside the coffins. The regulations say he must, and tonight the regulations are undefeated.
+TITLE: End of Beat 1
+CARD: Edgar Rayman marches east beside a cart of coffins, away from the fort, under orders. Behind him, twelve lamps burn to specification.
+In the fort's ledger, under a date and a bell, sits a description of a man in Vinson's patch who vanished into the dark. [S] has not yet tied it to Private Morrow. He is a thorough man. He will.
+This run is marked. It will end badly at the Commander's door.
+This run is clean. So far.
+Hints used: [F.state.hintsUsed]. Pages found: [F.pagesFoundCount()] of [F.pageTotal()].
+Beat 2: The Burial Ground
+
+--- Place: gate ---
+Iron wheels grind out of the east dark. A cart stacked with coffins rolls up behind a horse that gave up having opinions years ago. It stops at the gate. Everything stops at the gate.
+A bell tolls on the wall. The postern opens and a sergeant steps out with a lantern and a ledger, counting the lamp line aloud as he walks, then marching back.
+...ten. Eleven. Twelve.
+Down the road
+The sergeant's eyes are on him.
+Edgar takes three paces down the road.
+THE PARAPET: Sentry! Back to your post! Standing order one!
+Edgar steps back to the box. Standing order one is the single line everybody up there remembers.
+Edgar bets the parapet is shouting at somebody else and keeps walking.
+They are not.
+The sentry is watching. Skulking along a fort wall at night invites questions, and Edgar's answers do not travel well.
+
+[treeline]
+LOOK: Nothing back in the pines has improved since he left it.
+
+[gate]
+CHOICE: Wedged behind the lower hinge is a torn leaf from a Book of Vigils. Blank on the back. The Doctrine can spare one page.
+Barred from the inside. Edgar is now paid nothing to guard it from men exactly like himself.
+Oak, iron-banded, shut tight. Built to answer every question with "no."
+Edgar puts his shoulder to the oak. It does not budge.
+It is the size of a barn door. Even he has limits.
+Password's for coming in. You're on the outside. Read your orders.
+Edgar knocks politely. The sentry watches his knuckles with cold suspicion.
+He is not going to argue with oak.
+
+[board]
+CHOICE: Behind the peeled notice, an older sheet hangs loose: unclaimed lost property. Blank on the back. Edgar pockets it.
+The Verse of the Day, in a tidy clerk's hand: "The lamp that is tended does not fail. Book of Vigils, three, four." Underneath: "To be recited at the gate. Sgt. A. Pike."
+Two timber posts under the wall lamp. A fresh sheet is glued square over the older notices: GHOUL ALERT, printed big enough to read from the treeline. Under one lifted corner, smaller print peeks out: "...Book of Vigils..."
+He has what he needed. The rest is for the faithful.
+Glued flat with flour paste and the Commander's seal. His fingernails won't get under it.
+The board has nothing left for him.
+Edgar works the soldier's knife beneath the corner and peels the notice free in one clean sheet.
+N: Did you just pull down a posted notice?
+EDGAR: Reading it closer. Bad light.
+N: Taking down a notice is a flogging offence.
+EDGAR: Good thing I'm only borrowing it.
+[N] weighs the flogging, the paperwork, and the cold.
+N: Orders say I report what I see. I'm looking at the road.
+Paper and nails. Not worth what the voice takes out of him.
+
+[gatelamps]
+CHOICE: Tucked dry behind the post base is an old duty roster. Blank on the back. Edgar takes it; blank paper is just information waiting to happen.
+LOOK: A wall bracket by the board and an iron post beside the gate, both burning hard. The fort burns oil the way older towns burned prayers.
+Bolted down tight. Probably a form for unbolting them.
+Both lamps are burning fine. Touching them only invites a second count.
+Full reservoirs. The fort keeps its front porch bright; it is the side walls that go neglected.
+
+[sentry]
+[sentry()], stitched on his breast pocket. Young, freezing, leaning on his rifle like a man promised relief three hours ago.
+Government property. Too heavy besides.
+Edgar pats his shoulder. The sentry stares at the hand until Edgar takes it back.
+Only churned mud where the sentry stood, and a dark splash the lamps leave half-hidden.
+
+[cart]
+CHOICE: Under the bench sits a pad of blank manifests. Edgar slips one sheet free. The corporal will count the pad later and know it is short, without ever knowing who.
+LOOK: Seven pine coffins, stacked two high behind a horse too tired to flinch. A cask of pyre oil is lashed to the tailboard.
+Edgar reaches for the oil cask.
+The corporal does not look up. A flat, practised refusal.
+Edgar lifts the lantern to the stacked pine. Six heavy lids, one light.
+Six cannot answer, and the seventh is empty.
+The voice needs something living to break. Nothing in those boxes qualifies.
+
+[driver]
+LOOK: [driver()]. A clerk's narrow face on a soldier's shoulders. He grips the manifest tight against his ribs.
+Somebody would make him sign for the corporal.
+Edgar holds up the standing orders.
+I carry my own copy.
+Edgar flashes his carbon copy. The corporal checks it line for line against the original and lets out a small, satisfied breath.
+Empty box. The horse stands still in the traces, refusing to care.
+
+[sergeant]
+LOOK: [sergeant()]. Trimmed moustache, pressed collar, eyes already looking for the infraction you haven't committed yet.
+Edgar holds out the standing orders.
+I wrote those.
+The sergeant's book lies open in the mud. Someone will pick it up and finish the tally. Someone always does.
+
+[sentrybox]
+His sentry box now. First piece of property he has held in years, and the roof drips.
+A narrow wooden shelter, smelling of wet wool and old curses.
+It belongs to the man standing in front of it with a rifle.
+Edgar steps inside. Wet planks and cold wind. He steps back out.
+Too big for his pockets.
+He does not spend a piece of himself on wet timber.
+
+[postern]
+LOOK: Iron bars set in a low stone arch. Beyond them: a dry passage, a warm lamp, and the inside of the fort, close enough to spit through.
+The knife is not a key, and the iron knows it.
+Locked. Fresh brass padlock, no rust to work with.
+Attached to a fort.
+Edgar tries a quiet "Hello?" through the bars. Far down the passage, a door clicks shut.
+Cold iron and empty stone. Nothing behind those bars is worth the price.
+
+[emblem]
+LOOK: The Doctrine's mark chiseled above the arch: a lamp inside a ring of rays. They carve it on every gate, every ledger, and every gallows.
+Set high in the stonework, well clear of busy hands.
+Shattering the Doctrine's emblem would leave a signature. He leaves enough of those by accident.
+
+[darkgap]
+LOOK: A clean wedge of black where the dropped lantern died. It will not hold for long.
+Where the dropped lantern went out, the dark still waits. Not for long.
+
+==============================================================================
+BEAT 1: THE LAMP LINE
+==============================================================================
+Lamp four is burning. Nothing left to push back except his own thoughts, and oil won't touch those.
+The shadow is already sulking a yard off. With the lantern nearly dry, he shouldn't waste the wick.
+Edgar raises the lantern and begins to swing it across the dark.
+His name in her mouth is as cold as it ever was. He realises he has stopped swinging the lantern and has been staring at her face. The dark is a yard closer.
+Again. Do not look up this time.
+Edgar swings the lantern in a tight arc, eyes fixed on the mud. The shadow flinches back from the moving flame and settles a yard out, waiting.
+The flame shrinks to a blue nub. A thimble of oil left. He has bought minutes, not a fix. Lamp four needs its own fuel.
+Lamp four burns steady. One thing done right tonight.
+Dry well. Fire needs fuel, and the hand lantern has none left to spare.
+He steps forward with the flask. The shadow leans in to meet him. He stops. He has to push it back first.
+Edgar pours pyre oil into the well and touches the dying lantern to the wick. Yellow flame catches with a low cough.
+The shadow folds inward, thins to grey, and turns back into ordinary night between two posts.
+When he looks up, she is gone. She never stays once the light holds.
+Twelve lamps. Twelve lit.
+
+--- Place: lampline ---
+The Lamp line
+The lamp line runs east along the wall foot: twelve iron posts, forty paces apart. Lamp three burns. Lamp five burns. Lamp four is dead, and the dark between them has thickened into something paying attention.
+Someone stands inside it. Green skin, the colour of deep water seen from a bridge. She is smiling. He is alone out here, and she knows it.
+She is still there. She is always still there.
+Twelve lamps. Twelve lit. For once, the line is correct.
+Back to the gate, with his description in the ledger and a dead man in the road? The gate will not open for a man in Vinson's patch now.
+Round the wall
+Past lamp four, the dark chokes the path. Twelve lamps on the orders, and this is the one that matters.
+The rest of the line is lit and quiet. Walking it would only give him time to think.
+
+[wall]
+CHOICE: Crammed into a mortar crack is a folded requisition: "Oil, lamp four, one cask." Stamped DENIED in red ink. Blank on the back. Edgar pockets it.
+LOOK: Dressed stone running east, unbroken. No drains, no doors, no loose blocks. Built by men who knew Edgar's type.
+Edgar runs a palm along the mortar. Smooth as glass. No handholds.
+It is a wall.
+
+[lamps]
+Lamps three and five
+CHOICE: Pinned under the base of post three is a lamplighter's checklist. Every box ticked except lamp four. The back is blank.
+LOOK: Lamps three and five burn clean. Down the wall, the rest of the line marches off into the mist.
+Riveted to iron posts. Nobody walks off with fort fixtures.
+Both wells are full. Save the oil for lamp four.
+
+[lamp4]
+Lamp four burns a touch brighter than its neighbours, making up for lost time.
+Lamp four is dead. Cracked glass, dry well. Between posts three and five, the dark sits too heavy for the air around it.
+Cold iron, sunk deep into the frozen mud. It is not coming loose.
+The voice unmakes things. It does not light them.
+
+[shadow]
+LOOK: Not smoke, not flesh, though it moves like both. It pools wherever the light thins. Edgar knows the breed. They do not lunge; they wait for the wick to fail.
+Oil belongs in the lamp, not on the dark.
+Steel passes straight through them, and leaves your wrist numb to the bone.
+Edgar keeps his mouth shut. Shadows remember voices.
+Using the Shadow Lords' voice on a shadow is shouting at the sea in its own tongue.
+
+[shegra]
+Shegra. She ignores the lamp and the dark alike. She watches him as if the distance between them has already shrunk.
+Shegra. She ignores the lamp and the dark alike. She watches him the way a creditor watches a door.
+Edgar says nothing. Talking to her has never once ended in his favour.
+He does not touch her. He has one rule left, and that is it.
+He tried that, in the early years. She found it charming.
+
+==============================================================================
+BEAT 1 AND 2: THE ROAD, THE TREELINE, THE BURIAL GROUND BY NIGHT, THE OSSUARY
+==============================================================================
+TITLE: Shot, as absent
+CARD: The parapet reads standing order one the short way. At dawn, Sergeant Pike logs it in the gate book in three crisp lines: sentry absent from post; post found vacant; vacancy filled. He underlines "filled."
+BUTTON: Return to the gate
+TITLE: Counted, as the dead
+Dunmore recites the vigil article aloud, rests his rifle on the lectern, and fires once. Then he walks out to the road, checks the body against the manifest, and adds a neat line in ink: escort, abandoned vigil, burned with it. The fire takes one more.
+Dunmore recites Vigils nine, two aloud, braces his rifle on the lectern, and makes the verse true. "The escort is counted with the dead until the pyre is lit." The pyre is not lit yet. The manifest finally balances at seven.
+BUTTON: Return to before the road
+TITLE: Discharged, without leave
+CARD: The guard fires once from the hip without taking the pencil out of his mouth. Wren steps to the tent flap, eyes the body across the gateway, and updates the wound log: "Quarantine complete."
+BUTTON: Return to the pen
+TITLE: Taken, as stray
+CARD: At dawn the ghoul patrol finds one trail of army boots heading into the pines and a four-footed trail following it in. Nothing comes back out. Sergeant Pike logs the missing boots as desertion, which saves everyone a second form.
+BUTTON: Return to the edge of the trees
+TITLE: Seen, by lamplight
+CARD: At morning, Keeper Wicker finds the trap door standing open and a sentry's lantern set upright at the foot of the ladder, still burning, its glass licked spotless. He blows the wick out, climbs back up, and drives four nails through the boards. In his burning ledger he writes one line, thinks better of it, and strikes it through.
+BUTTON: Return to the ladder
+TITLE: Shelved, as unknown
+CARD: At morning, Keeper Wicker finds his trap door standing open and his lantern gone. He climbs down as far as he ever climbs down, and finds one fresh box resting on the nearest shelf. He labels it in his tiny hand, just like the last one he could not explain: "unknown, very polite."
+
+--- Place: road1 ---
+The road at night
+The road runs east from the gate, under the wall lamps and out across the moor. A mile on, one lit window marks the Keeper's shed.
+
+[wall]
+The fort wall
+LOOK: The fort wall, its lamps burning in a steady line toward the gate. From out here, the place looks finished. From inside, Edgar remembers, the work never stops.
+
+[gate]
+LOOK: Gate lamps, small at the end of the road. The way back.
+
+[sign]
+LOOK: A leaning post with one arm pointing east to the burial ground. Whatever the other arm named left with it.
+
+[footpath]
+LOOK: A worn track across the stubble to the dry ditch under the east wall. Not tonight. Tonight he walks through the front gate in a dead man's coat.
+Not tonight. The ditch will still be there tomorrow. The ditch is always there.
+Edgar takes one step toward the dark under the boughs. The two amber eyes glide one step closer, and something deep beneath the trees begins to rumble.
+He steps back into the moonlight. The eyes halt right at the edge of the light.
+Edgar decides a wolf is only a wolf and steps under the trees.
+It is not only a wolf.
+
+--- Place: treeline ---
+A short walk from the gate, the moor ends at a wall of black pines. A narrow track cuts between the trunks. An hour ago, Edgar walked out of it.
+Beneath the lowest boughs, two amber points open, a hand's width apart, knee-high in the dark.
+They do not blink. Then they do.
+
+[wolf]
+LOOK: A wolf, if the dark ever learned to wear a wolf's shape. Shadow-bound, the veterans call them: not a beast hiding in shadow, but shadow shaped into teeth. It trailed him out of the timber and stopped right where the moonlight begins.
+Edgar murmurs something low and steady, testing it like a stray hound. The amber eyes do not blink. Not a hound.
+The amber points pull back one pace from the lantern glow. One pace, no more. It knows how far light reaches.
+Not on that. Whatever made the wolf, the voice comes out of the same dark. Speaking would only call it closer.
+
+[pines]
+LOOK: Black pines packed tight as a wall. Nothing back in the pines has improved since he left it.
+
+[path]
+Path into the pines
+LOOK: The track he walked out on an hour ago. Narrower from this side.
+
+[tracks]
+His own boot prints coming out of the timber. Inside every sole sits a second print, four-footed, matching his stride until the moonlight hits the grass. There they stop.
+
+[fort]
+LOOK: Gate lamps, small and steady across the moor. Eyes at his back, a garrison waiting to hang him ahead. He has never felt warmer toward a lamp post.
+TULLY: You're not the cart.
+EDGAR: Private Morrow. Vinson's company.
+TULLY: Vinson's lot are still on the road. Cart goes up to the gate for its signature first, then rolls down to us. Nobody burns till the ink's dry. Nothing dead out here yet but the usual.
+TULLY: Pyre holds eight, Keeper says. Stacked for eight. If nine show up, somebody shares.
+BRANN: Seventeen logs to a course, four courses, Rota article three. You're standing on number eighteen.
+Edgar steps off the log.
+BRANN: Want the verse, try the gate. I don't hand out verses to strangers. Barely say them for the Keeper.
+
+--- Place: burial1 ---
+The burial ground
+The road ends at a fenced square of frozen turf. A pine pyre stands half stacked, and one warm window glows in the Keeper's shed.
+Two diggers in shirtsleeves lay the upper courses: a broad man wearing rings on every finger, and a smaller one counting under his breath.
+Tully steps across his path without looking up from the wood. "Not the old graves. Not at night." Edgar takes the hint.
+
+[tully]
+LOOK: A heavy-shouldered digger with nine iron rings, stacking split pine as if each log owed him money.
+Not on a man stacking firewood. Too close to the fort, too early in the night.
+
+[brann]
+LOOK: A small, sharp digger with a pencil behind each ear, counting logs under his breath and arguing with his own tally.
+He is only counting logs. Not worth what the voice takes.
+
+[pyre]
+LOOK: Split pine laid square and level, waiting for the cart. Somebody out here takes pride in the stack.
+Brann clears his throat before Edgar's fingers even reach the bark.
+
+[shed]
+Keeper's shed
+LOOK: Timber walls, a stovepipe, and one lit pane. Someone inside is writing; the shadow against the glass keeps dipping its pen.
+[THING.y] Q
+Edgar lifts the sentry's lantern high. The beam reaches down the aisle farther than oil light should carry, box after box, until it catches the far end of the aisle.
+Something long is folded on the floor between the shelves like a coat dropped in a heap. It unfolds, joint by joint. A pale face turns toward the glass, slow and attentive.
+Edgar drops his arm. The dark snaps back over the far shelves. Nothing down there settles back down.
+Edgar lifts the lantern a second time, just to be certain.
+He is certain. It is already halfway down the aisle.
+
+--- Place: ossuary ---
+Nine rungs down, the ladder meets packed earth. The cellar ought to be the size of the shed above it.
+It is not. Two straight walls of shelving run away from the ladder, past the footprint of the shed, past the burial fence, on into a dark the lantern cannot reach.
+Up the ladder
+
+[ladder]
+LOOK: Nine rungs back to the shed. He counted them coming down. He counts them again now, making sure there are still nine.
+
+[shelvesL]
+LOOK: Bone boxes, every one labelled in Wicker's tiny hand. Near the ladder, this winter's dates. Ten paces in, dates older than the fort. Further down, the handwriting never changes.
+His hand stops an inch short. Every box down here is somebody. He already carries enough of those.
+
+[shelvesR]
+LOOK: The shelves run dead straight, shrinking into the black until the boxes look the size of teeth. The line does not curve. The moor above would have to.
+
+[label]
+A fresh label
+LOOK: One box at eye level, lid ajar, fresh paper glued to the wood. The ink is still wet: "Rayman, E." Tomorrow's date.
+He leaves it alone. Touching it feels like signing for it.
+
+[dark]
+Where the shelves converge, the lamplight gives up. Something down that aisle is awake now, and it does not need oil to see.
+Where the shelves converge, the lamplight gives up. Something inside that black holds completely still, listening.
+Edgar takes three paces toward the dark. The lamplight refuses to follow him. He takes three paces back, and the glow returns, waiting.
+Edgar walks past the edge of the light, counting boxes as he goes so he can find the ladder back.
+At two hundred, the numbers on the boxes begin counting with him.
+Edgar opens his mouth, and the dark speaks first, in his own voice, half a breath early. He clamps his jaw shut.
+
+==============================================================================
+BEAT 2: THE BURIAL GROUND
+==============================================================================
+By the manifest
+Breathing, as observed
+Ash, as entered
+Present, as answered
+rotate([o.rot] [x] [y])
+Edgar opens his mouth, and the thing under his ribs breaks loose before he can clamp his teeth.
+does not fall. Something crosses the mud in less than a breath, and then there is only the place where he stood. Every head in the field snaps towards a sound with no echo.
+Edgar drops to one knee in the frozen mud. Someone rings the cart bell over and over, frantic, as if brass could undo it.
+SAYS: Doctrine Procedure for the Shadow-Bound. I have the form. Step one. Identify.
+Lanterns swing up. Pale beams lock onto the same coat.
+SAYS: Step two. Restrain.
+Coffin rope comes off the cart. [digger()]'s hands shake so badly that he fumbles his coil into the mud. On the pyre, coffin four sits crooked, its lid slid an inch off true. Inside is pitch dark, and company.
+SAYS: Step three. Charges. Murder of [victim()] at the vigil. Consort with the Shadow. Neglect of the vigil.
+Coffin rope bites into his wrists, knotted twice. Diggers' knots. They hold.
+He can no longer use anything.
+SAYS: Step four. Silence the voice.
+Wicker folds a burial shroud into a gag, apologising softly to the cloth, and then to Edgar.
+folds a burial shroud into a gag and cinches it behind Edgar's skull.
+He can no longer talk.
+SAYS: Step five. Enter it.
+writes the entry in the manifest margin, under coffin seven, where there is space.
+He can no longer take anything.
+SAYS: Step six. Sentence. Ordinance and Doctrine agree for once. The pyre.
+SAYS: Step seven. Execute.
+The timber is already stacked and oiled. Nothing goes to waste here.
+Coffin four sits open an inch. Inside is dark. He can still reach it.
+snatches up the dropped coil.
+Wicker reaches over and nudges coffin four's lid square. Untidy work bothers him.
+shoves coffin four's lid square with his boot.
+TITLE: By the manifest
+They burn him on the pyre beside Vinson's six. [officer()] amends the manifest to seven dead, matching the issue count at last.
+Wicker murmurs a blessing over the flames anyway, gentle to the end. Nobody else speaks.
+Nobody says a word over the pine.
+Edgar dives under the shifted lid into coffin four, landing on a soldier three days dead, and drags the pine shut over them both.
+A freezing forearm lies across his throat. Slowly, the fingers tighten.
+Outside, lanterns sweep the fence line. Nobody opens a coffin outside the walls. That would trigger a ghoul procedure.
+When the footsteps drift towards the road, Edgar heaves the lid and rolls clear. The dead hand comes with him as far as its arm allows. Brittle nails rake four shallow trenches across his wrist before he rips free.
+Something that should have stayed dead has broken his skin.
+The burial ground, the vigil. [dead], killed in the dark of the vigil. Assailant not seen. The escort, Pte. Morrow, missing from the fence line, presumed taken by the same. Coffin four found disturbed; contents now of unknown status. Signed, [who].
+Nobody writes down what they saw. A shadow-bound escort puts every signature on his manifest in the ledger beside him. "Missing, presumed taken" puts nobody anywhere.
+He walks west through the dark, away from the fire, towards the only lamps he knows. At dawn a ghoul patrol picks him up on the Harrow road, wrist bleeding, coat stinking of pyre oil.
+They ask nothing. A man clawed by the dead goes to the quarantine pen first. Questions wait until after.
+Edgar Rayman marches back to the fort in irons, suspected of being dead. If he can prove he is alive, the Doctrine will open the gate. He has never had to prove that before.
+Edgar Rayman reaches the quarantine pen at dawn with a dead man's nail marks across his wrist. If he can prove he is alive, the Doctrine will open the gate. Tonight that may not be true for long.
+Edgar Rayman stands sentry at the fort gate again, in a dead man's coat, on the wrong side of the oak. The examiner is due at the gate this morning. If Edgar can talk his way past the examiner, he is in. If not, it is a long day at the gate.
+Edgar Rayman reaches the quarantine pen at dawn, grey with the dust of the dead, carrying nothing but a knife. If he can prove he is alive, the Doctrine will open the gate. He has nothing left to prove it with.
+The fort's ledger holds a description of a man in Vinson's patch. The examiner reads the ledger before his first patient.
+TITLE: End of Beat 2
+CAPTION: The Burial Ground
+This run is marked: the gate route is closed to it.
+This run is clean. So far.
+Ghoul exposure: the examination will be harder.
+Hints used: [F.state.hintsUsed]. Pages found: [F.pagesFoundCount()] of [F.pageTotal()].
+Beat 3: Back at the gate (not built yet)
+Beat 3: The Examination
+Play Beat 2 again
+Start from Beat 1
+The burial ground lies a mile east of the fort, just far enough that the wind rarely carries it back. Low fence, ash trench, and a pyre of split pine stacked dead level.
+Two diggers sit eating bread on the cart's tailboard. Beside the pyre, an old man in a soot-black cassock murmurs to each coffin as it comes down, like a host greeting late guests.
+CORPORAL DUNMORE: Six to the pyre at the next bell. Seven returns to stores at dawn. The escort stands vigil until the fire is out. That is you.
+EDGAR: How long does a fire take to burn out?
+CORPORAL DUNMORE: As long as it takes. The vigil lasts the same length.
+CORPORAL DUNMORE: Sentry. You are entered on the vigil roll as Morrow. Stand where the Keeper can see you.
+CHOICE: Why's coffin seven going back?
+CORPORAL DUNMORE: Coffins that have not touched the dead return to stores. Seven has not touched the dead. Therefore, stores.
+EDGAR: And where are stores?
+CORPORAL DUNMORE: Inside the fort. Under the east wall, beside the lamp oil.
+Inside the fort. Edgar's eyes slide back to coffin seven.
+CHOICE: Could I ride back with it?
+CORPORAL DUNMORE: Escorts walk. Coffins ride. The distinction has never caused confusion before.
+CHOICE: Who checks inside the coffins?
+CORPORAL DUNMORE: Nobody. I tally them, the Keeper blesses them, the diggers haul them. Opening a coffin outside the walls triggers a ghoul procedure, and nobody here wishes to fill out that packet.
+CHOICE: Can I stand vigil sitting down?
+CORPORAL DUNMORE: The Book of Vigils specifies that the escort stands. It is in the verb.
+CHOICE: I'll stand vigil until dawn.
+CORPORAL DUNMORE: At the fence. Face the fire. Hands where the dead can see them.
+Edgar takes his post by the rails and stares into the sparks. Behind him, coffin seven stays shut on the cart all night.
+"Article six," Brann says before Edgar opens his mouth. Tully nods so hard his iron rings click together.
+BRANN: On break. Diggers' Rota, article nine: fifteen minutes after unloading.
+BRANN: Still on break.
+TULLY: That's a nail.
+BRANN: Rota, article six.
+TULLY: Marks on the wood.
+Edgar steps clear of the pyre just as Tully looks up from his bread.
+Tully grabs his bread. Brann checks both pencils. They march to the far fence at the exact speed of men refusing to admit they're running, and plant their backs against the rails.
+CORPORAL DUNMORE: Diggers. You are off the cart.
+Nail in six, Corporal. From inside. Rota, article six.
+Claw marks on six, Corporal. Rota, article six.
+CORPORAL DUNMORE: Noted. Keeper, the Rota requires your all-clear.
+A nail! My goodness. Well, whatever is fretting in there, the glass will tell us, and the fire will settle the rest. They shall have their all-clear after the rite, Corporal, not a moment sooner. The Book is very particular about order.
+Claw marks? On one of mine? Oh, the poor dear. They do grow restless before the fire. They shall have their all-clear after the Breath Rite, Corporal, not a moment sooner. The Book is very particular about order.
+CORPORAL DUNMORE: Then until the rite, the cart stands unminded.
+He enters that too. Coffin seven rests alone on the bed, clear at last.
+Talk to the diggers
+CHOICE: Mind sitting somewhere else?
+BRANN: Rota, article four. Diggers mind the cart till the Keeper gives the all-clear.
+TULLY: We mind it by sitting on it.
+BRANN: Warmest box in the field. Nobody's been in it.
+TULLY: Fire's right there.
+BRANN: Rota, article eleven. Diggers may warm up at the pyre once the Keeper says the Last Word.
+EDGAR: Has he said it?
+TULLY: Never says it unless someone asks.
+BRANN: Nobody asks. Goes on forever.
+CHOICE: Ever seen a ghoul?
+TULLY: Uncle saw one at Millhaven. Dug its way through two inches of pine before anyone heard it. Left its fingernails in the lid.
+BRANN: Any ghoul sign, it's Rota, article six. We pull back to the fence and wait for the Keeper's all-clear. We're paid to dig, not wrestle the dead. Barely paid to dig.
+One sign, and the cart empties.
+CHOICE: Take a look at coffin six.
+TULLY: It's a box.
+BRANN: Nice bit of pine.
+Both go back to chewing.
+Edgar is not handing a ghoul's nail to a man who wears nine iron rings against ghouls.
+Brann reads it twice. "Millhaven road. We're on the Harrow road." Tully nods solemnly. "Different ghouls."
+KEEPER WICKER: Ah, our escort! Welcome, my boy. Everyone's lovely and quiet tonight, which always puts one at ease.
+KEEPER WICKER: Still keeping watch? Good. The dead appreciate company.
+CHOICE: What happens now?
+KEEPER WICKER: First the Breath Rite, then the fire. I hold the glass to each lid in turn. If it stays clear, they are properly gone, and we light the pine with a clean conscience. Never burned anyone with a dirty one yet.
+EDGAR: Ever had one fog?
+KEEPER WICKER: Once. Lovely fellow. Terribly apologetic about the whole thing.
+KEEPER WICKER: Only I've left my glass in the shed, and the Book forbids me to leave the dead unlit. So we wait. They don't mind, of course. At my age, neither do I.
+CHOICE: Need a hand with anything?
+KEEPER WICKER: How kind! I need my glass for the Breath Rite, and I've left it in the shed. The Book forbids me to leave the dead unlit, so here we wait.
+EDGAR: I could fetch it.
+KEEPER WICKER: Oh, the shed is strictly for clergy and the dead, I'm afraid. You are neither.
+KEEPER WICKER: Wait, you're the escort! Book of Vigils, nine, two: the escort is counted with the dead until the pyre is lit. So you may go in after all. Knock first, please, and don't touch the urns.
+EDGAR: I'm counted with the dead?
+KEEPER WICKER: Only until the fire catches! Then you're right back with the living. Keeps the ledgers neat, doesn't it?
+CHOICE: Tell me about ghouls.
+KEEPER WICKER: There's a little catechism. Every child learns it by heart, then forgets it till the night they wish they hadn't.
+KEEPER WICKER: By three signs shall the risen be known. The breath that will not cloud the glass. The hand that claws from within. The cut that does not bleed.
+EDGAR: And if a man shows all three?
+KEEPER WICKER: Ah. Then we put the Book away and send for the examiner.
+Edgar glances down at the crusted claw marks on the back of his hand. They bled plenty when the wolfkin opened them. Good.
+CHOICE: Haven't you a Last Word for them, Keeper?
+CHOICE: What about coffin seven?
+KEEPER WICKER: Seven's empty, dear boy. Blessing an empty box feels terribly presumptuous.
+KEEPER WICKER: Hm. Scratches. From outside, I'd say. The splinters lift the wrong way for fingernails. Someone's been fiddling with a blade.
+His rheumy eyes drop to the knife at Edgar's hip, linger a second, and drift politely away.
+KEEPER WICKER: After the rite, I shall have a word with whoever did it. A gentle one.
+KEEPER WICKER: Thank you, my boy. Now, all kneel, eyes to the earth. The dead deserve a bit of privacy when we ask them a personal question.
+Dunmore shuts the manifest and kneels behind his lectern, regulation straight. At the far fence, Tully and Brann drop to their knees facing the rails. Wicker stoops over coffin one with the glass.
+Every head bowed. Every eye on the mud. For the length of six short prayers, nobody is watching coffin seven.
+The Breath Rite
+CHOICE: Kneel with the others.
+Edgar drops to one knee out of sheer habit. He has knelt for worse men.
+Somewhere around the fourth prayer, he remembers what he is throwing away.
+KEEPER WICKER: Six clear glasses. And now once more, for our diggers. They were a touch too far off to count. The Book is very strict about inclusion.
+Every head bowed. Every eye on the mud. For the length of six short prayers, nobody is watching coffin seven.
+CHOICE: Climb into coffin seven.
+Edgar slips the lid aside, swings his boots in, lies flat, and eases the pine down over himself in one smooth motion. Quiet as a thief.
+Pitch dark. Fresh-cut pine. Bitterly, he admits the carpenter did good work.
+KEEPER WICKER: ...and the sixth glass is clear! Properly gone, every last one, bless them. Now for the all-clear.
+A soft brass tap hits the wood inches above his nose. Wicker has set the glass down on coffin seven to free both hands for the blessing.
+Inside coffin seven
+CHOICE: Take the glass.
+CHOICE: Leave it where it is.
+Edgar nudges the lid a finger's width, draws the brass glass inside, and closes the seam. Leave a Keeper's mirror on an empty box and someone comes back for it.
+The box lurches upward, barely an inch, and stops dead.
+BRANN: It's empty.
+TULLY: Heavy and empty, then.
+CORPORAL DUNMORE: The manifest says empty. The weight says occupied. Until the glass settles it, we treat it as a body. Keeper, the glass.
+CORPORAL DUNMORE: A body requires the Breath Rite before transport. Keeper.
+KEEPER WICKER: Now where... I put it down right here. Just a moment ago. Oh dear, I seem to have misplaced the glass.
+Inside the dark, the brass mirror rests cold on Edgar's chest.
+CORPORAL DUNMORE: Then the body is of unknown status. Ordinance of the Ghoul, Article Three: a body of unknown status shall be burned without delay.
+TULLY: Could crack the lid and look.
+BRANN: Opening a box outside the walls is a ghoul procedure.
+CORPORAL DUNMORE: We do not need a ghoul procedure. We have a fire.
+The coffin tilts, rises between grunting shoulders, and thuds down onto creaking pine. Every clever thing Edgar did tonight is about to be set alight with him inside it.
+Outside, a match scrapes. Then the slow glug of oil over the corners, and Wicker murmuring a soft word over each splash.
+Edgar keeps his hands to himself. Touching the glass gets noticed. Leaving it alone is discipline.
+The coffin lifts an inch and slams down.
+CORPORAL DUNMORE: A heavy coffin holds a body. A body requires the Breath Rite before transport. Keeper, the glass. It is right on the lid.
+Cold brass slides to the crack an inch from Edgar's mask vents. He locks his lungs. He holds it until black spots swim behind his eyes. Then his chest breaks.
+KEEPER WICKER: Oh! Oh dear me. That's breath.
+TITLE: Breathing, as observed
+CHOICE: The Doctrine has no form for a living soldier hidden in an empty coffin, so it files him under desertion. Private Morrow is hanged at dawn and buried in coffin seven, which has finally touched the dead, and so no longer needs to return to stores.
+Return to before the glass
+The glass is still on the lid. He has not chosen yet.
+BRANN: Article six discharged.
+Silence. Somewhere on the stack, a split log shifts.
+CORPORAL DUNMORE: Private Morrow. Report.
+BRANN: Book of Vigils, nine, two, Corporal. Escort's counted with the dead till the pyre is lit.
+CORPORAL DUNMORE: Then count him.
+BRANN: Six on the pine. One empty for stores. One escort, counted with the dead.
+CORPORAL DUNMORE: Present, by the Book. Enter it.
+In the dark, Edgar lets out a breath he has been holding since the gate. For the first time tonight, a rule broke his way.
+CORPORAL DUNMORE: Present by the Book is not present in the field. A man who leaves his vigil leaves his post. A man who leaves his post is a deserter.
+TULLY: What do they do with deserters?
+TULLY: No beams out here.
+KEEPER WICKER: Well, my shed has a sturdy tie-beam...
+CORPORAL DUNMORE: Consecrated roof. We carry him back. The gate has a good beam. Morrow knows it. He stood under it all evening.
+Edgar remembers the beam. He had admired the pulley.
+CORPORAL DUNMORE: A deserter wants back through the gate. The only thing going back through the gate is coffin seven. Search it.
+CORPORAL DUNMORE: Book of Vigils, nine, two. Counted with the dead until the pyre is lit. The pyre was lit at the second bell. Private Morrow has been alive and absent since then.
+CORPORAL DUNMORE: Since the second bell. Search coffin seven.
+Boots crunch beside the cart. A thick thumb finds the lid seam, an inch from Edgar's mask.
+CHOICE: Hold the lid shut.
+Edgar braces both palms against the pine.
+CORPORAL DUNMORE: Swollen in the damp. No sense splintering stores property. Check it by weight. Lift.
+The lid cracks a finger's width. Night air hits his wrist.
+BRANN: Corporal. Opening a box outside the walls is a ghoul procedure.
+The lid drops shut.
+CORPORAL DUNMORE: Then we search it by weight. Lift.
+Nobody moves for two heartbeats. Then the lantern rises, and the manifest flips open.
+TITLE: Present, as answered
+CHOICE: Dunmore enters Private Morrow as present, accounted for, and unlawfully occupying fort stores. The Ordinance has no form for a soldier who answers from inside a coffin, so it defaults to desertion. They hang him from the gate beam at dawn, which he still insists has excellent joinery.
+Return to before the search
+The thumb is still on the seam. He has not answered yet.
+Edgar drops to one knee again. Muscle memory holds him down through all six prayers.
+KEEPER WICKER: All clear! Bless them. Now, the fire.
+Wicker touches a taper to the oiled corners. The pine catches with a dry roar.
+BRANN: Article six discharged.
+Tully and Brann stroll back to the cart and claim coffin seven with fresh bread. Edgar climbs slowly to his feet. His ride into the fort has two diggers sitting on it again.
+CORPORAL DUNMORE: You will know at three.
+CORPORAL DUNMORE: Three. Escort, stand vigil at the fence. Face the fire. Hands where the dead can see them. Until dawn.
+Edgar takes his post by the rails and stares into the sparks. Behind him, coffin seven stays shut on the cart all night.
+The last ember goes grey. Pale light leaks over the moor.
+CORPORAL DUNMORE: Vigil complete. Lash coffin seven for stores. Escort, fall in behind the cart.
+Edgar tramps west behind the box he meant to ride in. Even the horse refuses to look at him.
+EDGAR: Haven't you a Last Word for them, Keeper?
+KEEPER WICKER: The Last Word! Bless my soul, I'd forget my own burial. Come along, everyone. Kneel by the fire and face the flames. The dead do like to see who sees them off.
+Dunmore kneels beside his lectern, eyes on the fire. Tully and Brann hop off coffin seven with undisguised relief and huddle as close to the heat as the Rota permits.
+Edgar drives the ghoul's nail into the side of coffin seven, point inward, as if something inside had pushed it through a seam.
+BRANN: Article six. Second instance.
+KEEPER WICKER: That is no knife work, Corporal. A true sign on an empty box, after the fire's lit. Before I put glass to that lid, we say the Purging Prayer. All kneel, eyes on the fire. Do not look back at the cart.
+Dunmore drops to his knees beside the lectern, jaw set. At the fence, Tully and Brann kneel with their eyes squeezed shut. Behind them, coffin seven waits unguarded.
+The Last Word
+The Purging Prayer
+Edgar drops to his knees with the rest. Habit again.
+KEEPER WICKER: What a devout young man! Three prayers on his knees tonight, and not a single grumble.
+TULLY: Built for kneeling, that one.
+Edgar sinks back onto his knees. The mud already fits them.
+KEEPER WICKER: Down again! Corporal, have you ever seen such piety in an escort?
+CORPORAL DUNMORE: Once. In a deserter. Shortly before he deserted.
+BRANN: He's working up to something.
+TULLY: Or he likes the heat.
+Edgar kneels. Nobody speaks this time. Dunmore has stopped watching the fire and started watching him.
+When the prayer closes, the diggers stroll back to the cart and reclaim coffin seven.
+CHOICE: Climb into coffin seven.
+Pitch dark. Fresh-cut pine. The fire hisses somewhere to his left.
+KEEPER WICKER: ...and the Purging Prayer is said. Now, the glass.
+A soft brass tap hits the wood inches above his nose. Wicker has set the glass down on coffin seven to free both hands for the all-clear.
+The Last Word goes on forever, as promised. Then boots crunch back to the cart, and two diggers settle onto the lid above his face.
+The fire roars, then mutters, then ticks. By the time the cold creeps through the pine, it is nearly dawn.
+CHOICE: Take the glass.
+Edgar nudges the lid a finger's width, draws the brass glass inside, and closes the seam.
+BRANN: Article six discharged.
+CHOICE: Leave it where it is.
+Edgar keeps his hands to himself. Touching the glass gets noticed. Leaving it alone is discipline.
+CORPORAL DUNMORE: The manifest says empty. The weight says occupied. Until the glass settles it, we treat it as a body. Keeper, the glass.
+KEEPER WICKER: Now where... I put it down right here. Just a moment ago. Oh dear, I seem to have misplaced the glass.
+Inside the dark, the brass mirror rests cold on Edgar's chest.
+KEEPER WICKER: The glass is for the dead before the fire, Corporal. That fire is out. The Book has no rite for a box after the ashes.
+CORPORAL DUNMORE: Then the body is of unknown status. Ordinance of the Ghoul, Article Three: a body of unknown status shall be burned without delay.
+CORPORAL DUNMORE: The Ordinance says without delay. It does not specify fresh timber. Put it on the embers.
+The coffin tilts, rises between grunting shoulders, and settles onto the glowing bed. Somebody pours the last of the oil over the lid.
+CHOICE: Lie still. Trust the regulations.
+Edgar holds his nerve. The regulations have been wrong about him all night. Surely their streak runs out now.
+TITLE: Ash, as entered
+CHOICE: Coffin seven burns down with the other six. By morning Dunmore amends the manifest: seven dead from Captain Vinson's convoy, exactly as issued. The paperwork was right all along. At Harrowdon, the clerks pass the sheet around as a triumph of method. Wicker enters one extra line in his ledger, and for want of a name, writes "Morrow."
+Return to before the fire
+He is still in the coffin. The fire has not caught yet.
+Edgar raps twice on the underside of the lid.
+CORPORAL DUNMORE: Coffins do not knock.
+KEEPER WICKER: Oh, the dead do settle, Corporal. Sounds remarkably like a polite rap at the door. Perfectly natural.
+CORPORAL DUNMORE: Then it is settling. Proceed.
+Two pairs of boots bolt for the fence.
+KEEPER WICKER: Escaping air, Corporal. The dead often sigh.
+CORPORAL DUNMORE: That was a complete sentence.
+KEEPER WICKER: Only two words.
+The lid flies back. Edgar sits up out of a coffin on top of a lit pyre, wearing a dead man's coat and a dead man's mask, as the first tongue of fire licks the pine.
+Four witnesses. Nobody breathes.
+Tully lets out a yelp. Brann yells "Article six!" already in full sprint. Both hit the fence at the exact same instant.
+Dunmore flips open the manifest, finds coffin seven, and writes carefully in the margin.
+CORPORAL DUNMORE: Coffin seven. Contents: one.
+EDGAR: I can explain.
+CORPORAL DUNMORE: You may. To the examiner. Ordinance of the Ghoul, Article Four: anything that rises from a coffin shall be examined in the quarantine pen before it may pass the walls.
+EDGAR: And if it passes?
+CORPORAL DUNMORE: Then it may pass the walls.
+EDGAR: Through the gate?
+CORPORAL DUNMORE: Through the gate.
+Edgar climbs off the pyre and holds out his wrists. Closer to the gate than he was an hour ago.
+
+--- Place: burial ---
+The burial ground
+Edgar backs out of the mist, keeping both wrists intact. The ghoul reaches after him until the dark hides it.
+CORPORAL DUNMORE: Your sleeve is torn, Private.
+EDGAR: Snagged it on the fence.
+CORPORAL DUNMORE: Fence nails do not tear a sleeve from cuff to elbow. Stand where the Keeper can see you.
+The procedure has him now.
+The Keeper's shed. Edgar has enough trespassing charges pending for one night.
+CORPORAL DUNMORE: Escort. The vigil holds until the fire is out. Your post is the fence.
+Vigil holds until the fire is out, and the fire hasn't even been lit. The road back isn't going anywhere.
+CORPORAL DUNMORE: Escort. Standing order two. Your dead are this way.
+Edgar keeps walking. The fort lamps sit a mile ahead, warm in the dark.
+CORPORAL DUNMORE: Vigils, nine, two.
+Behind him, a rifle bolt slides home.
+
+[pyre]
+LOOK: Split pine, stacked square, oiled at all four corners. Six coffins rest on top like parcels for a post that only runs one way.
+Shaving curls off the pine would only help it catch faster.
+Edgar keeps his boots off the timber. He has a bad feeling he will be invited up later.
+Nothing comes back off a pyre. That is the point of a pyre.
+The voice does not light fires. It does other things, and they are worse.
+
+[cart]
+Six coffins lighter now. Coffin seven still rides the bed, with two diggers and their supper parked on its lid.
+Coffin seven sits alone on the bed, waiting for dawn and the gate.
+Everything on that cart is signed for, down to the axle grease.
+
+[coffin7]
+Plain pine, better joined than the other six, as if the carpenter knew this one would make the return trip. Tully's supper is on the lid. So is Tully.
+Plain pine. Unnailed lid. Empty by order, heading back inside by footnote.
+Coffin seven is the box he needs them to trust. The sign belongs on another one.
+KEEPER WICKER: Blade marks again, dear boy? I did say I would have a word.
+Tully is sitting on it. Brann is sitting on Tully's coat, which is also on it. No vacancy.
+Edgar lifts the lid an inch. Four heads snap round. He drops it shut and gives the pine two brisk pats, inspecting the joinery. Nobody looks away.
+Coffins require a countersignature. He has signed enough tonight.
+The voice needs something living to break. With luck, the only living thing in that box will be him.
+
+[coffin6]
+Coffin six is burning with the other five. Whatever marks it carried are going up with it.
+A black nail juts from the pine, point first, as if it broke off from inside.
+Five raw furrows gouged down the pine, splintered upward as if clawed from inside.
+Coffin six. Smooth-planed pine. Somebody took pride in the joinery of a box meant to be ash by morning.
+Coffin six is on fire. Edgar gets close enough to singe his sleeve, and no closer.
+Coffin six is on fire. Nothing he carries improves that.
+One sign on coffin six is plenty.
+Edgar drives the ghoul's nail into the side of coffin six, point first, as if it broke off from inside.
+One sign on coffin six is plenty.
+Five furrows is plenty. Six would look like carpentry.
+No reason to carve up a dead man's box. Yet.
+Edgar drags the blade down the grain five times from the head end, tearing splinters up like desperate nails. He wipes the sawdust off his thumb and does not look at the box.
+
+[coffin4]
+LOOK: Coffin four sits crooked, its lid slid an inch off true. Inside is pitch dark, and company.
+
+[trench]
+LOOK: Knee-deep, long, and grey at the far end. Tonight's ash goes straight on top of last night's. Nobody asks who lies at the bottom.
+That is the final step, and he is trying to skip several.
+
+[fence]
+CHOICE: A burial form has blown onto a fence nail and snagged there. Blank on the back, unnamed on the front. Edgar slips it free.
+LOOK: Low post-and-rail fencing circling the field. Keeps nothing out. Keeps the boundaries legal.
+
+[fortlamps]
+The fort's lamps
+LOOK: Twelve lamps a mile west, burning to regulation. From this distance the fort looks almost warm. Its only free lie.
+
+[horse]
+LOOK: The horse has made this run more times than anyone standing here. It faces away from the pyre and chews nothing.
+Edgar asks how it manages. The horse does not break stride with its apathy.
+
+[dunmore]
+LOOK: Corporal Dunmore stands behind a folding lectern, ticking coffins off the manifest by lantern light. He carried the lectern a mile on purpose.
+The lectern stands alone. The manifest lies open on it, waiting for someone to finish the tally.
+
+[wicker]
+LOOK: Keeper Wicker. Thin as kindling in a soot-black cassock. He leans a hand's width from each lid, squinting at the wood grain like small print.
+"The rite requires every soul kneeling, eyes to the earth," Wicker says gently, "and those two are chewing bread on a coffin. I won't pray over chewing." He hands the glass back.
+Where the old man stood, his glass lies face down in the mud.
+
+[tully]
+LOOK: Tully. Wide shoulders, uneasy eyes, and an iron ghoul charm on every finger, including two from rival parishes.
+
+[brann]
+LOOK: Brann. Small, sharp, a stub of pencil tucked behind each ear. Reads the back of every form before he touches the front.
+
+--- Place: coffin ---
+Inside coffin seven
+
+==============================================================================
+BEAT 2: THE GRAVES
+==============================================================================
+Interred, as found
+Edgar steps in to pull a loose nail by hand. Cold fingers lock around his ankle before he can shift his weight.
+TITLE: Interred, as found
+CHOICE: The ghoul drags Edgar down into the clay with it. At first light, Wicker finds plot nine neatly mounded over and adds a single line to his ledger in his smallest hand yet: "Plot nine, now two."
+Return to the old graves
+He is still out of its reach.
+Edgar slips one arm free and dangles the empty sleeve of Morrow's coat just inside its reach. The ghoul rakes wool from cuff to elbow and keeps the strip. A loose black nail stays hooked in the torn hem.
+Edgar pulls the nail free and wraps it in a scrap of cloth.
+Edgar steps in fast and hacks a loose nail free at the knuckle. Too slow pulling back. Its other hand catches his wrist and draws two cold lines across his skin before he wrenches clear.
+He stares at the two lines on his wrist. They do not bleed as fast as they should.
+Something that should have stayed dead has broken his skin.
+No soldiers in earshot. Edgar speaks into the fog, and the sound tears loose from under his ribs.
+The ghoul goes slack mid-reach and drops forward into the clay. The mist around plot nine pulls inward, then hangs dead still.
+Three paces beyond the broken fence, green skin shows pale against the dark. Shegra stands watching him, smiling as if he had called her by name.
+He does not answer. He prises one black nail off the stilled hand and backs away toward the ash trench.
+Something in Edgar has changed. It will not change back.
+
+--- Place: graves ---
+The old graves
+Beyond the ash trench, the old ground sinks under knee-high mist. Leaning headstones from before the Ordinance, when the Doctrine still buried its dead whole.
+Half a man rises from a sunken plot, jammed at the hips in thawed clay. It turns toward Edgar's boots and spreads five long black nails.
+It lunges. Its reach is longer than it looks.
+Plot nine is quiet. Whatever held the body upright has left it slumped across the dirt.
+The half-buried ghoul sways in plot nine, fingers working in the mist.
+
+[plot9]
+Slumped face-down in the thawed clay. No soldiers heard. That does not mean nothing heard.
+Still clawing the mist, one nail lighter. It does not seem to miss it.
+Grey skin split at the knuckles, wet clay packed into its ribs. Stuck at the waist, which is the only reason Edgar is still standing. Its black fingernails hang loose from the beds.
+Nothing left in it to listen.
+Edgar asks how long it has been down there. It answers with a wet click at the back of its throat and lunges six inches closer.
+One nail is plenty. He leaves the rest where they lie.
+Nothing left in it to use that on.
+One nail is plenty. He leaves the rest where they lie.
+One nail is plenty. He is not going back in for a second.
+It is already still. Whatever moved it is gone.
+
+[headstones]
+LOOK: Weathered slate, names worn smooth by rain. No lamps out here. The Doctrine stopped lighting the old plots once it started burning the new ones.
+Even Edgar draws the line at grave robbing stone.
+
+[fence]
+LOOK: Split rails rotted through at the base. The boundary between the old dead and the new. Neither side respects it.
+
+==============================================================================
+BEAT 2: THE KEEPER'S SHED
+==============================================================================
+Correct in every particular
+Edgar speaks into the quiet room. The sound was made for breaking men. Spent on a rat, it feels obscene.
+The rat goes flat. Outside the window, even the wind seems to drop.
+Boots pound frozen mud. Lanterns flare against the pane. Edgar's knees fold under him on the planks.
+SAYS: Doctrine Procedure for the Shadow-Bound. Step one. Identify.
+The doorway fills with brass lamps and familiar faces.
+SAYS: Step two. Restrain.
+Tully and Brann inch through the doorway with coffin rope, neither eager to lead. Beneath Edgar's knees, the floorboards give with a wet creak. The wood around the trapdoor is rotted through.
+SAYS: Step three. Charges. Use of the voice in a house of the Keeper. Consort with the Shadow. One rat.
+He can no longer use anything.
+SAYS: Steps four and five. Silence the voice. Enter it.
+He can no longer talk.
+SAYS: Step six. Sentence. The Book permits the nearest beam.
+SAYS: Step seven. Execute.
+The planks round the trapdoor are soft and black. Below them is dark. He can still reach it.
+Brann tests the dark planks with his toe, feels them sag, and sidesteps onto solid timber beside Edgar.
+TITLE: Correct in every particular
+CHOICE: They hang him from the shed's tie-beam: closer than the gate, and allowed by the Book. Wicker enters his name in the burning ledger, on the blank leaf he had been saving. Beneath it, in the same tiny hand, he enters the rat.
+Edgar throws his weight onto the soft planks. They snap. He plunges into the ossuary in a storm of splinters and dry bone, his pockets spilling into the black around him.
+He finds the knife by feel, because the edge bites his palm. Everything else is gone in the dark.
+He has lost everything he carried but the knife.
+The shed of the Keeper: a sound with no name. Floor collapsed into the ossuary. Suspect not recovered. Recovered among the bones:
+a prayer mirror,
+a ghoul alert notice, a copy of the gate standing orders, and a burial manifest signed Morrow.
+The Keeper requests the return of his mirror.
+He crawls the length of the vault on bruised palms, over other men's ribs, until cold air hits his mask vents: the ash chute to the trench. He drags himself out at first light, coated grey from hair to boots.
+The ghoul patrol on the Harrow road watches a man climb out of an ash trench at dawn, powdered head to heel in the dust of the dead. They haul him to the quarantine pen without a single question. First mercy he's caught all night.
+
+--- Place: shed ---
+The Keeper's shed
+Edgar knocks. A mild voice calls "Come," and he steps inside.
+One timber room. Shelves of labelled urns, a desk, a lectern, and an old man in a soot-black cassock writing by candle without looking up.
+Edgar knocks on the empty shed, as instructed. Nobody answers. He steps inside.
+One timber room. Shelves of labelled urns, a desk, a lectern. Beeswax and tallow, trying and failing to hide the smell of cold ash.
+
+[mirrorcase]
+A shaving mirror and a hand mirror. The brass glass sits heavy in his pocket, borrowed from an old man who trusted him.
+A felt-lined box holding three glasses: a shaving mirror, a hand mirror, and a palm-sized brass glass stamped with the lamp in its ring of rays.
+KEEPER WICKER: Those are for the rites, Private.
+A shaving mirror and a hand mirror. The brass glass sits heavy in his pocket, borrowed from an old man who trusted him.
+The rat sits square on the lid of the case. When Edgar's hand comes near, it stops gnawing and shows him a row of yellow teeth. The glass stays where it is.
+Edgar pockets the brass one: the only glass in the case blessed, and the only one clean.
+
+[urns]
+LOOK: Rows of clay urns labelled in the same tiny hand: names, dates, and one that reads, "unknown, very polite."
+A coat, a mask, a lantern: fine. He draws the line at stealing someone's uncle.
+
+[desk]
+Desk and burning ledger
+CHOICE: Tucked between the last entry and the back board is one clean leaf of heavy paper. Wicker was saving it for someone. Edgar claims the honour.
+LOOK: Wicker's burning ledger. Forty years of names, the handwriting shrinking each winter as if he were conserving paper.
+He is not writing his own name in a burning ledger. Not even sure which one he'd use.
+
+[lectern]
+LOOK: A Book of Vigils lying open to book nine: "The escort is counted with the dead until the pyre is lit." Underlined twice in ink. Apparently it comes up.
+
+[cassock]
+LOOK: A spare cassock hanging on a peg, patched neatly at both elbows.
+One stolen uniform is a disguise. Two is a wardrobe problem.
+
+[trapdoor]
+LOOK: Heavy planks fitted with an iron ring. The ossuary lies underneath: whatever the fire leaves behind. The boards around the frame are black and soft with damp.
+KEEPER WICKER: No place down there for the living, Private. I barely go down myself.
+He lifts the ring an inch. Cold rot rises through the seam. He lowers it without a sound.
+Edgar hauls the trap door back, lifts Wicker's lantern off its hook, and climbs down.
+
+[window]
+LOOK: Through the smeared pane: the pyre, the cart, and Wicker chatting warmly to the pine boxes.
+
+[wicker]
+LOOK: Keeper Wicker, old as the shelves, entering names in the burning ledger by candlelight. He has not looked up yet. He does not need to.
+KEEPER WICKER: You're early, Private. Tonight's dead are still heading up to the gate for their signature.
+EDGAR: Private Morrow. Wanted to see where they were bound.
+KEEPER WICKER: Here. Everyone comes here. Most of them only once.
+KEEPER WICKER: Off you go, Private. I'll see you when the cart comes back from the gate. I see everyone when the cart comes back.
+An old man with a pen, in his own shed, recording the dead. Edgar leaves the knife on his belt.
+Not on the Keeper. Whatever Edgar is, he is not that.
+
+[rat]
+LOOK: A fat rat crouched on the Keeper's strongbox, gnawing something Edgar prefers not to identify.
+Edgar grabs for the rat. It sinks its teeth into his wool cuff, drops off the strongbox, and streaks across the planks.
+EDGAR: Gah! Filthy little biter!
+Edgar shakes his hand hard. Two small holes in the wool. Under them, two dark beads well up on his wrist. Slowly. Too slowly.
+It squeezes through the gap beside the trap door and vanishes. Under the floor, it lets out one sharp squeal, followed by a frantic scramble of claws. Then quiet.
+KEEPER WICKER: Under the floor? Then that's the last of him. Nothing that goes down there comes back up.
+Edgar wishes it a pleasant evening. Easily the warmest exchange he's had since dusk.
+Not with the Keeper three paces away.
+Not with the Keeper in the room.
+The only living ear this room ever had went under the floor, and nothing living came back up.
+The voice wants a living ear. In this room, the only one belongs to the rat on the strongbox.
+
+==============================================================================
+DAWN: THE ROAD AND THE GATE AT DAWN
+==============================================================================
+TITLE: Shot, as sighted
+CARD: Ghoul alert, Harrow road, first light: a figure in the mist calling a soldier by name, the exact trick the risen use. Three rifles answer. The smallest man fires last, reaches the road first, and stands looking down at Private Morrow for a long time before the corporal opens his book.
+BUTTON: Return to the road
+TITLE: Shot, as deserted
+CARD: Dunmore handles it properly: rifle braced, after reading the relevant article aloud. Then he enters the escort on the manifest as "returned to the dead", which squares the tally neatly. Coffin seven enters stores empty, as issued.
+BUTTON: Return to before the lamp line
+Short of the gate, the patrol halts. The lead soldier raises a gloved hand, and all three freeze, heads tilted toward the mist.
+Edgar steps off the road onto the frozen stubble, and runs.
+Dunmore says it once, flat and final. He does not shout after him. He opens his book and writes.
+The east wall looms out of the grey, a dry ditch cutting along its foot. Edgar drops into it at full tilt.
+Harrow road, dawn. Escort Pte. Morrow abandoned the cart without leave and fled toward the east wall. Deserter under the Ordinance: shoot on sight. Signed, Cpl. Dunmore.
+
+--- Place: road ---
+The road at dawn
+The road west runs straight across the moor. The cart already leads by a hundred yards: Dunmore at the bridle, Tully and Brann behind the tailboard, coffin seven lashed tight. Nobody looks back. Nobody has ever had to.
+Across the stubble rises the fort's east wall, with a dry ditch running along its foot. The stores lie under that wall, along with everything Edgar came back for.
+CORPORAL DUNMORE: Escort. Keep up.
+Follow the cart
+Run for the east wall
+
+[patrol]
+The ghoul patrol
+LOOK: Three soldiers in gas masks, rifles low, tramping along the wall foot toward the gate: the dawn ghoul patrol. The smallest one at the back walks like Hobb. Edgar holds still on the road and lets the mist hide him.
+Edgar draws a breath to hail them, then lets it die. Under a ghoul alert, a voice calling out of the mist gets only one kind of answer.
+Edgar cups his hands around his mask and shouts across the stubble: "Hobb!"
+Three masks snap round. Three rifles come level. They do not shout back.
+Too far across the stubble, and three of them. Drop one, and the other two answer in lead.
+
+[wall]
+The east wall
+LOOK: The east wall across the stubble, a dry ditch tucked beneath it. Somewhere along that stone sits the stores door where empty coffins go in. Dunmore keeps a rifle on the cart, and his aim is probably as tidy as his penmanship.
+Not from the road. He has to break across the stubble first.
+
+[footpath]
+LOOK: A worn track beaten straight across the stubble, cutting off the bend in the road. It runs directly to the dry ditch beneath the east wall, well clear of the gate.
+Take it, and he leaves the cart, the road, and the escort roll behind. Dunmore will notice. Dunmore always notices, in ink.
+
+[gate]
+LOOK: The fort gate waits at the end of the road, its lamps still burning into the grey. The cart is nearly there. Reach it, and he is back on sentry duty.
+
+[sign]
+LOOK: A crooked way post with one arm pointing toward the gate. Weather has stripped the lettering bare. Nobody on this road has ever needed directions.
+The cart halts at the gate. Everything halts at the gate. Tully and Brann trudge off toward the quarantine pen, as the Ordinance demands of anyone who handles the dead. Coffin seven waits on the bed, lashed for stores until the noon bell.
+CORPORAL DUNMORE: Escort Morrow. Vigil is complete; the escort reverts to his post. Your post is the gate.
+Dunmore tucks the manifest under one arm and follows the diggers toward the pen.
+The morning sentry hands over his lantern with undisguised joy. A sleepless private in a dead man's coat takes his place, orders folded in one fist. The gate stays barred. Wrong side of the oak, much better light to admire it in.
+The postern clangs open again. Out steps a lean man in a cleric's black coat, hauling a doctor's satchel, a folding table, and the expression of someone who has not slept since the last reign.
+WREN: Pen. Tent. Lamp. Someone's moved my tent pegs again.
+The examiner. Every man who escorts the dead passes through his tent before re-entering the fort. Every man except the gate sentry.
+EDGAR: Examiner. I need examining.
+WREN: You're on duty. I do not examine sentries on duty. Get relieved, then queue.
+WREN: Still standing there, I see.
+Wren scratches a short tick into a pocket notebook.
+A second tick goes down beside the first.
+WREN: Three wasted minutes. I bill the Doctrine by the minute. Good morning, sentry.
+He shoulders his folding table and heads toward the quarantine pen. He does not look back. Nobody in this fort ever does.
+Talk to the examiner
+I'm not the sentry. I'm Morrow, the escort.
+You stand at the sentry's post holding the sentry's lantern. The post decides who you are. Restful, isn't it, letting the woodwork choose?
+Standing order one: I can't leave until I'm relieved. So examine me here.
+Precisely. You cannot leave, so you cannot queue, so I cannot examine you. You have argued yourself straight into the mud. Congratulations.
+The escort is counted with the dead until the pyre is lit.
+The pyre was lit. I watched the smoke from the parapet. You're back among the living now. My condolences.
+Captain Vinson sent me.
+Captain Vinson is on the burial manifest and, as of last night, in the ash trench. He sends very little these days.
+CHOICE: Standing order two: a sentry may leave his post to escort the dead.
+Edgar holds out the standing orders and plants his thumb under line two.
+EDGAR: Standing order two. A sentry may leave his post to escort the dead. I left it. Nobody ever relieved me of the escort.
+WREN: So you're an escort, standing in a sentry's mud.
+WREN: Aren't we all. Pen. Move.
+
+--- Place: gatedawn ---
+The gate at dawn
+Back down the road
+
+[wren]
+LOOK: Examiner-Confessor Aldous Wren: half physician, half Doctrine cleric, thoroughly sick of both. He clears every returning escort before the gate opens. Just not the gate sentry.
+Pull a knife on the examiner, at dawn, beneath a manned parapet? He'd rather not die stupid.
+WREN: A burial manifest naming you as escort. I examine escorts inside the pen, not sentries at the gate. Make up your mind which you are.
+Wren is the only man holding the key to the gate today.
+
+[board]
+The gate board, standing orders pinned beneath the verse of the day. Standing order one: the sentry shall not leave his post until relieved. Standing order two: a sentry may leave his post to escort the dead of his own company.
+
+[cart]
+LOOK: The cart from the burial ground, parked by the gate. Coffin seven rides on the bed, lashed for stores, waiting for the noon bell. The way in, parked at his elbow.
+Not in daylight, with the whole wall awake and the examiner ten yards off. Not yet.
+
+[gatedoor]
+LOOK: Barred oak, looking just as unimpressed in daylight as it did by lamp.
+Barred from inside. This morning it opens on the examiner's say-so and nothing else.
+
+==============================================================================
+BEAT 3: THE EXAMINATION
+==============================================================================
+Proved, by the lamp
+Hanged, as entered
+TITLE: Held, as presumed
+CARD: Unknown, presumed ghoul. Edgar spends the full watch in the pen beside Hobb: three days of damp straw, trough water, and Wren's bell. On the fourth morning a clerk rides in from Harrowdon to match held names against the circulars. He stops at "Morrow", and orders the mask off.
+BUTTON: Return to before the examination
+TITLE: Absconded, as observed
+CARD: The guard does not bother shouting. He notes the hour on his slip, licks the pencil, and fires once. Wren steps out of the tent, eyes the body draped over the rails, and updates the wound log: "Cause, absconding. Witness, everyone."
+BUTTON: Return to before the rails
+TITLE: Watered, as held
+CARD: Three days of shared water with every suspect under the Ordinance, and one of them had carried the rot since the Harrow road. On the fourth morning Wren examines Private Morrow through the rails, holding the lamp at arm's length. The flame bends so violently it snaps out.
+BUTTON: Return to before the trough
+[TIE_Y] Q[x]
+First light. The guard unlocks his irons at the pen gate and shoves Edgar toward the tent flap.
+WREN: Next. Alive, I assume. They always claim to be.
+Wren glances up from the night's ledger, stops on Vinson's patch, and flips one page back.
+WREN: Vinson's patch. The ledger already has a page for you. Skip the eyes and the wound. Lamp.
+Wren swings the iron lamp stand toward Edgar's chest. The flame bends hard toward him, starving for the dark under his coat.
+WREN: Shadow-bound. As recorded. Guard!
+First light. The dawn patrol hands Edgar over at the pen gate. The guard jerks his chin toward the tent flap.
+First light. Wren marches Edgar from the gate to the pen himself, clears Dunmore and both diggers at the rails in three brisk minutes, and jerks a thumb at the tent flap.
+First light. The guard pulls the irons off at the pen gate and points Edgar toward the tent flap instead.
+WREN: You. Stand there and watch. I am not explaining this twice.
+WREN: Hobb, Private. Eyes.
+Wren holds a brass lens to Hobb's eyes, left then right. Wide and terrified, but clear.
+WREN: Masks come off for the eyes, before you start. Regulation. Ghouls hide behind rubber, and so do worse things.
+Hobb extends his bandaged hand. Wren peels the cloth back, sniffs once, and writes.
+WREN: Ghoul, Harrow road. Witness, patrol corporal. Every cut enters the log with its cause and a living witness. No witness, and I write unknown, presumed ghoul.
+Wren swings a tall oil lamp toward Hobb's chest. The flame burns straight and calm. A shriving flame pulls toward the shadow in a man; Hobb has none left to pull at.
+WREN: Clean, apart from the bite. Held for the full watch. Three days. Next.
+WREN: Not you. You wait till I finish writing this up. Back in the pen. Ring the bell when you're ready to waste my morning.
+WREN: Next. Alive, I assume. They always claim to be.
+WREN: Eyes. Mask off.
+Edgar's fingers catch the rubber strap and freeze there.
+WREN: Mask. Off. I have six more waiting behind you.
+Return to before the examination
+Edgar points through the open flap at the notice post in the pen.
+WREN: Who nailed that up?
+EDGAR: The Doctrine, I imagine.
+WREN: Article two. Masks remain on during an active alert. Lean in. Closer. I am not climbing into your lap, Private.
+Brass lens, lamp glare, scratched mask glass. Wren grunts. Clear enough.
+Edgar holds out his hand: four crusted claw marks across the knuckles.
+WREN: And the wrist. The patrol report lists it as torn by the dead. Witness, Hobb.
+WREN: Struck through. Marked. Witnessed, and the witness witnessed. Someone in that pen has been reading the Ordinance.
+WREN: Cause and witness.
+WREN: Witness, the vigil roll. You stood beside that fire all night under a corporal and a Keeper. Whatever tore you happened in full view of the Doctrine.
+HOBB (OUTSIDE): Cart iron, sir! I saw it!
+WREN: Cart iron. Four parallel gouges.
+HOBB (OUTSIDE): Very old cart, sir!
+WREN: Cart iron. Witness: Hobb, Private, presumed alive.
+WREN: A struck entry requires the initial of the named witness. Nobody has struck this one. Torn by the dead, it stays.
+EDGAR: Wolf on the road. Nobody saw it.
+WREN: Then nobody saw it. Unknown, presumed ghoul. Held for the full watch.
+Wren swings the lamp stand toward Edgar's chest.
+Behind the table, the loose canvas shivers. Cold morning air slips under the cut ties, and the flame bends away from Edgar.
+WREN: Leaning away. Never seen it lean away from anyone. Hm. Apparently the Doctrine approves of you. Clean.
+A draught curls under the cut ties. The flame flickers, resists for a heartbeat, then pulls straight toward Edgar's ribs anyway.
+The flame snaps straight toward Edgar's chest, hungry for what lives under his ribs.
+WREN: Shadow-bound. Naturally. Before breakfast. Guard!
+WREN: Declared clean. Go be someone else's headache.
+The guard cracks the gate the width of a shoulder. Edgar steps through. Inside. At last.
+Passing the guardroom, he slips Hobb's letter into the post sack. Underlined: alive.
+Two paces on, a runner steps into his path.
+RUNNER: Escort Morrow? The Commander wants your report. Immediately.
+Edgar Rayman stands inside the fort. Private Hobb is nowhere at all. His letter sits unsent in Edgar's coat, and the wound log holds no witness for the hand. The Commander wants the escort's report.
+Edgar Rayman is inside the fort at last, wearing a dead man's coat, walking straight toward the one man in the building who knows his face.
+TITLE: End of the demo
+CAPTION: Beat 3: The Examination
+Hints used: [F.state.hintsUsed]. Pages found: [F.pagesFoundCount()] of [F.pageTotal()]. Endings found:
+of [F.endingsTotal()].
+Play Beat 3 again
+Start from Beat 1
+The guard's whistle tears the morning open. Edgar's knees buckle: not the voice this time, just cold certainty.
+SAYS: Doctrine Procedure for the Shadow-Bound. Step one. Identify.
+Wren thrusts the lamp close to Edgar's face. The flame claws toward the glass.
+SAYS: Step two. Restrain.
+The guard fumbles irons through the tent flap. Wren sets the lamp down on the very lip of the folding table, closer than he should. Hot glass, a full oil well, dry canvas right behind it.
+SAYS: Step three. Charges. Shadow-binding, proved by the lamp. Impersonation of the living, pending.
+He can no longer use anything.
+SAYS: Step four. Silence the voice.
+Wren lifts an iron bit from the instrument tray. Naturally he keeps one handy.
+He can no longer talk.
+SAYS: Step five. Enter it.
+He can no longer take anything.
+SAYS: Step six. Sentence. The gate beam. I shall sign the death certificate now, to save the walk later.
+SAYS: Step seven. Execute.
+The lamp teeters on the lip of the table. Oil, glass, and canvas. Still within reach.
+Wren catches sight of the teetering lamp, clicks his tongue, and slides it safely to the center of the table.
+Edgar sweeps the lamp off the boards. Burning oil splashes across the table and shoots up the canvas wall in a single bright curtain.
+The heat splits his mask lens. Melting rubber clings to his cheek. He rips it free and bolts through smoke, canvas, and pen rails with every eye in the yard locked onto his bare face.
+Examination tent, first light. Escort "Morrow" proved shadow-bound by the shriving lamp. Torched the tent. Bare face observed by examiner, pen guard, and one detainee. Signed, Examiner-Confessor A. Wren.
+TITLE: Proved, by the lamp
+CHOICE: They hang Private Morrow from the gate beam in full daylight, his death certificate already signed and blotted. Wren logs the cause as "shadow, by the lamp", then strikes "Morrow" and writes "unknown", since fire does not bother with names.
+Edgar opens his mouth, and the thing under his ribs answers before he can stop it.
+The guard does not even drop. Something crosses the pen in less than a breath, and the rails stand empty where he leaned.
+Edgar hits his knees in the straw. Inside the tent, a wooden stool clatters over.
+SAYS: Doctrine Procedure for the Shadow-Bound. Step one. Identify. Somebody in this pen.
+Wren steps out of the tent with the wound log tucked under his arm. He looks at the empty rails. He looks at the two men left inside.
+SAYS: Step two. The ledger requires a name. One of you did that.
+Hobb presses back against his crate, dead pale, holding up his bandaged hand as if gauze could prove innocence.
+SAYS: Step three. Restrain.
+He can no longer use anything.
+SAYS: Step four. Silence the voice.
+He can no longer talk.
+SAYS: Step five. Sentence. The gate beam.
+SAYS: Step six. Execute.
+The ledger wants a name for the dead guard. Hobb is standing right beside him.
+Hobb points first. Straight at Edgar. His hand shakes, but his finger stays level.
+Edgar points at Hobb.
+HOBB: What? No! No, I was sat right here, I...
+Wren opens the log and writes. Hobb, Private. Ghoul-bitten, and now this. The Ordinance keeps a very short form for men like that.
+They hang Hobb from the gate beam as the sun clears the ridge. In the uproar, nobody thinks to examine the escort.
+Edgar walks through the gate behind the burial detail, Hobb's letter still folded in his coat.
+TITLE: Hanged, as entered
+CHOICE: Hobb's hand shakes, but it points straight. Wren enters "Morrow, escort, the voice" right beneath Hobb's bite in the wound log. They hang Edgar from the gate beam in clear daylight. Hobb watches from behind the rails and asks the replacement guard if the post sack has gone yet.
+HOBB: You. You're my relief.
+HOBB: Got put on the Harrow road because of you. Pike said nobody leaves his post before the bell, verse or no verse. Dawn patrol. Ghoul in a ditch.
+HOBB: Then we hauled you off that same road. I had your boots.
+Talk to Hobb
+CHOICE: How's the hand?
+HOBB: Throbs. Wren says three days. If it's still my hand in three days, I walk out clean.
+HOBB: Mum doesn't know. Nobody's sent word, and I can't hold a pencil.
+CHOICE: I could write to your mother for you.
+CHOICE: The examiner wants a witness for my hand.
+HOBB: Course he does. And I'd be lying for the bloke who landed me on the Harrow road. Why would I do that?
+CHOICE: The patrol report says my wrist was torn by the dead. Strike it.
+HOBB: My name's on it as witness. Only I can strike it, with my initial.
+HOBB: Can't grip a pencil. I can scratch a mark left-handed, but a mark needs a witness. Only the guard counts.
+CHOICE: You'll vouch for my hand, then?
+HOBB: Cart iron. Saw it myself. I'll holler it straight through the canvas if I have to.
+Edgar flips the burial manifest over to the clean side. Hobb passes him a chewed pencil stub.
+Hobb passes him a chewed pencil stub and a blank leaf ripped from his pay book.
+HOBB: "Dear Mum." Then, you know. Something sensible.
+CHOICE: "I fought the ghoul bravely."
+HOBB: I ran. Write that I ran. She'll know if I'm lying.
+CHOICE: "I am warm and well fed."
+HOBB: She's met the army. Cross that out.
+CHOICE: "There was an incident on patrol."
+HOBB: Good. Sounds like paperwork. She trusts paperwork.
+CHOICE: "If they keep me, I died a hero."
+HOBB: I'm not dead! Don't give them ideas.
+CHOICE: "If they keep me, it is only three days."
+HOBB: Right. Put that. Sign it "your son, Hobb, still alive." Underline alive.
+Edgar underlines alive, twice at Hobb's insistence, and folds the sheet into his coat.
+HOBB: Right. Whatever you need for those marks, I saw it happen. Word of honour.
+Talk to the pen guard
+CHOICE: I'm ready for the examiner.
+PEN GUARD: About time. Examiner! Next one!
+CHOICE: Hobb will strike the patrol report. Witness his mark.
+PEN GUARD: Witnesses witness each other. Article nine. My shift slip's needed a countersignature since midnight, and nobody's touched it.
+He pokes a smudged slip through the rails, a stub of pencil dangling from it on string.
+Sign the guard's shift slip
+CHOICE: Sign as Pte. Morrow.
+Edgar writes Pte. Morrow. His wrist only tries to spell Rayman for the first two strokes.
+Hobb scratches a shaky left-handed cross over the patrol entry. The guard countersigns Hobb; Edgar countersigns the guard. The line vanishes under wet graphite.
+CHOICE: What's in the crate?
+PEN GUARD: Night's haul. One boot, one tooth, somebody's tin canteen. All going in the log, none of it going anywhere useful.
+Edgar rings the hand bell. Far too loud for its size.
+
+--- Place: pen ---
+The quarantine pen
+Back inside the pen. Hobb sits hunched on a crate beside the trough, nursing his bandaged hand against his ribs.
+Edgar passes the tent wall. Through the canvas, the lamp's shadow bends toward him like a hound picking up a scent. Edgar freezes.
+Edgar lifts the latch on the pen gate. Beyond it wait the fort gate, the road, and daylight.
+PEN GUARD: Quarantine. Back on the straw.
+He drops the latch.
+Edgar lifts the latch again and steps out toward the gate, the road, and the morning.
+PEN GUARD: Second time's the regulation.
+
+[hobb]
+LOOK: Private Hobb, minus one rifle, plus a thick bandage. He keeps glancing at his knuckles as if waiting for them to turn traitor.
+Edgar looks at his blade, then at the kid clutching his bandaged hand. No. Not him.
+Edgar steps forward with the blade low.
+PEN GUARD: Knife in the pen!
+Hobb shakes his head. "You hold it. If they keep me, post it. If they don't, post it anyway."
+Not on a frightened kid with a bandaged hand. He is not that far gone.
+
+[guard]
+LOOK: A grey-haired soldier with a whistle, a pencil on twine, and his back turned to the pen. Under the Ordinance, trouble only comes from outside.
+Edgar weighs a borrowed army knife against a whistle, a rifle, and a wall packed with reinforcements. The knife loses.
+Edgar thrusts the blade between the rails.
+
+[post]
+GHOUL ALERT, nailed straight and official. Masks stay on. Edgar has never felt such warmth toward Commander Rundle's stationery.
+A bare timber post with a single empty nail at eye level. Under the Ordinance, an alert only holds while posted.
+Edgar presses the ghoul alert onto the empty nail. Last night he stole it off a board; this morning he enforces it.
+Ordinance of the Ghoul, article two: during an active alert, masks remain on. He reads it twice for the sheer pleasure of it.
+
+[trough]
+LOOK: Shared trough water for every detainee under the Ordinance. Chopped straw floats on top, along with something cloudy.
+Edgar looks from the trough to Hobb's bandage and back again. Not thirsty.
+Smoke and hot rubber have scraped his throat raw. He lifts the mask an inch and drinks.
+
+[bell]
+LOOK: A heavy iron bell hanging from a hook. Ring when ready to waste Wren's morning.
+
+[pengate]
+LOOK: Chained timber gate with a brass padlock. The guard holds the key and only turns it for Wren's call.
+Padlocked tight. Opens for the bell and nothing else.
+
+[crate]
+The night's haul waiting to be logged. Pinned under a flat stone sits a ghoul alert notice dusted grey with bone ash. His.
+The night's haul waiting for a clerk: one mud-caked boot, a ghoul's tooth wrapped in rag, and a battered canteen.
+Nothing left worth risking his fingers for. Just a boot, a tooth, and a tin cup.
+While the guard scans the road, Edgar reaches through the rails and slides his ghoul alert out from under the stone. Confiscated property, reclaimed.
+
+[ties]
+of the tent ties hang cut. The canvas lifts and flaps above them.
+Short hemp ties peg the canvas down just outside the rails. Directly behind that cloth sits Wren's table and the shriving lamp.
+Every tie along this wall hangs loose. One more gust and the whole tent leaves for Harrowdon.
+Edgar reaches through the rails and saws a rope tie clean through. The canvas lifts an inch; cold air rushes beneath it.
+Another hemp tie snaps. The canvas bellies inward.
+
+[glow]
+Lamplight on the canvas
+The flame's silhouette stands steady on the canvas, even tilting slightly away from him in the draught. It has lost interest.
+The flame's shadow bends straight toward him through the cloth, tracking the shadow in his ribs. A sharp draught from this side might push it back.
+
+[rails]
+LOOK: Three rough timber rails. Easy enough to vault, provided you ignore the guard's rifle and his shift slip.
+Edgar plants a boot on the bottom rail, eyes the rifle slung across the guard's back, and steps down again.
+Edgar clears the rails in one clean vault. Honestly, not bad form.
+
+--- Place: inside3 ---
+Inside the gate
+
+--- Place: tent ---
+The examiner's tent
+
+[lamp]
+LOOK: Tall iron stand, clear glass chimney, oil well topped up. The flame pulls toward whatever shadow a man carries.
+Wren bats his hand away without raising his eyes from the log.
+LOOK: Open to this morning's sheet. Every line lists a cause and a witness, or the single ugly word "presumed."
+LOOK: A three-legged stool, still warm from Hobb.
+LOOK: A narrow cot with the blanket squared to regulation corners. Nobody has ever been permitted to lie on it.
+LOOK: Tied back on its cord. Outside wait the pen, the rails, and Hobb watching every move.
+
+==============================================================================
+BEAT 3B: THE GATE BY DAY
+==============================================================================
+"The light that is shared is not diminished." Book of Vigils, three, nine.
+Edgar takes three paces down the road.
+THE PARAPET: Sentry! Back to your post! Standing order one!
+He steps back to the box. Above him, the parapet holds its aim a beat longer before looking away.
+Edgar decides an all-night vigil has earned him a short walk.
+The parapet disagrees, once.
+TITLE: Relieved, by the parapet
+CARD: The morning watch knows standing order one by heart, and its aim is steady in daylight. At muster, the duty sergeant reads the gate book aloud: sentry absent from post at dawn; post found vacant; sentry located forty yards down the road. Examiner Wren signs the death slip without walking any closer.
+BUTTON: Return to the post
+TITLE: Shot, as grave robber
+CARD: A rifleman on the wall spots the morning's relief elbow-deep in a stores coffin in broad daylight, and does the quick sum the Ordinance taught him. Brann writes up the incident report. It runs three pages, with an appendix on knotwork.
+BUTTON: Return to before the cart
+Wren's tent flap drops shut. Morning grinds on. The parapet changes watch, the mud begins to steam, and Edgar keeps his post in a dead man's coat. Coffin seven sits on the cart at his elbow, lashed for stores until the noon bell.
+Out of the postern steps Brann, examined, cleared, and lugging a bundle of fresh-cut spades with the Rota jammed under one arm.
+BRANN: Morning, Morrow. Don't mind me. Fresh spades for the burial ground. Waiting on the sergeant to sign me out.
+BRANN: And before you ask: no. Pike's rule. Whoever gives the sentry the verse becomes his relief. Ask Hobb how well that worked out. I've got spades to sharpen.
+Don't speak to me. I'm on duty. Thanks to you. Pike's rule, Morrow. Pike's rule.
+Talk to Brann
+CHOICE: What's today's verse?
+BRANN: Nice try. Not to the sentry. You'd stick me in that box till noon.
+BRANN: I'm not leaving yet. I'm waiting. You can't challenge a man who's waiting. Pike's rule, subsection waiting.
+CHOICE: "The light that is shared... is the light that is spent." That today's?
+BRANN: Spent? Is NOT DIMINISHED. [VERSE] Honestly, Morrow, it's pinned right on the...
+Brann stops dead.
+EDGAR: Thank you, relief.
+BRANN: No. No, no, no. I said it to the gate. I was facing the gate.
+EDGAR: You were looking straight at me.
+Standing order one has no subsections. Brann sets his spades down hard and steps up to the post.
+BRANN: Noon bell. I'm off at the noon bell. Then you get your sentry box right back, Morrow, with my compliments.
+Edgar leans an elbow on the cart wheel, casual as he can manage, and lifts two fingers toward the pen.
+From behind the rails, an iron bell erupts: loud, tinny, relentless.
+WREN: Who is hammering that bell? Is somebody dying? Somebody had better be dying!
+Every helmet on the parapet snaps toward the pen. Brann cranes out past the sentry box to look.
+Edgar slices the hitch clean with the knife, lifts the lid a hand's width, and folds himself into coffin seven.
+Edgar picks the hitch loose with his fingernails, lifts the lid a hand's width, and folds himself into coffin seven.
+The lid drops home. Slack rope lies tangled across the pine.
+The bell stops. Brann turns back to his post, and his eyes snag on the cart.
+BRANN: Who lashes a stores load like a bootlace? Rota, article twelve: a load is lashed square or not at all.
+Brann cannot leave bad knotwork alone. He hauls the rope tight, throws two crisp hitches, and gives the lid a sharp pat.
+Inside the dark, Edgar hears each knot bite home. He couldn't get out now if he tried.
+The noon bell tolls over the wall.
+The postern bangs open. Out marches the stores corporal: wide-shouldered, unhurried, a heavy ring of keys at his hip and a stores ledger under his arm.
+STORES CORPORAL: Stores. One coffin, pine, number seven, empty, for return. Who's sentry?
+The corporal runs a thick thumb along the lashing across coffin seven.
+STORES CORPORAL: Lashed square. Somebody out here knows a proper knot.
+STORES CORPORAL: Sign here, sentry. Coffin seven. Empty.
+Brann signs. The main gate groans open. The corporal takes the horse by the bridle and leads the cart inside the fort.
+HOBB: Morrow. Wren checked my hand at sunrise. Three days, he says. Three days sat on this crate.
+HOBB: Nobody tells me a thing. Nobody's even written to my mum.
+Talk to Hobb
+CHOICE: I'll write your letter.
+CHOICE: When you see me by the cart, ring the bell.
+HOBB: The bell? Why would I do a favour for you? Nobody does anything for me.
+HOBB: Nobody's even written to my mum.
+HOBB: The bell? Wren'll come flying out. Whole parapet'll gawp.
+EDGAR: That's the idea.
+HOBB: ...You wrote my letter. All right. By the cart. I'll ring it like the yard's on fire.
+Edgar flips the burial manifest over to the clean side. Hobb passes him a chewed pencil stub through the rails.
+Hobb passes him a chewed pencil stub and a blank leaf ripped from his pay book through the rails.
+HOBB: "Dear Mum." Then, you know. Something sensible.
+CHOICE: "I fought the ghoul bravely."
+HOBB: I ran. Write that I ran. She'll know if I'm lying.
+CHOICE: "I am warm and well fed."
+HOBB: She's met the army. Cross that out.
+CHOICE: "There was an incident on patrol."
+HOBB: Good. Sounds like paperwork. She trusts paperwork.
+CHOICE: "If they keep me, I died a hero."
+HOBB: I'm not dead! Don't give them ideas.
+CHOICE: "If they keep me, it is only three days."
+HOBB: Right. Put that. Sign it "your son, Hobb, still alive." Underline alive.
+Edgar underlines alive, twice at Hobb's insistence, and folds the sheet into his coat.
+HOBB: Right. I owe you one, Morrow. Just the one.
+Dark. Pine. The cart jolts over cobbles, pulls under the east wall, and stops. Heavy hands drag coffin seven off the bed and drop it onto wet planks.
+STORES CORPORAL: Coffin seven, Commander. Present and empty.
+Through a seam under the lid, Edgar catches a slice of the stores door, polished boots, and a bald, bearded head lit orange by the hatch lamp.
+COMMANDER RUNDLE: Find me this escort Morrow. I want his report.
+TITLE: End of the demo
+CAPTION: Beat 3B: The gate by day
+CARD: Edgar Rayman lies inside the fort, sealed in coffin seven beneath the east wall, lashed square by the fussiest digger on the Rota. Four feet away stands the one man in the garrison who knows his face, asking for the escort Morrow.
+Hints used: [F.state.hintsUsed]. Pages found: [F.pagesFoundCount()] of [F.pageTotal()]. Endings found:
+of [F.endingsTotal()].
+Play Beat 3B again
+Start from Beat 1
+
+--- Place: gate3b ---
+The gate by day
+Back down the road
+Back down the road is the wrong direction. Inside is where he needs to be, and inside is parked right beside him.
+To the quarantine pen
+Standing order one. The sentry does not leave his post until relieved.
+
+[brann]
+Brann, gate sentry under protest. He stands in the mud as if the post were cut two sizes too big.
+Brann: small, quick, a pencil stub behind each ear, and every verse in the Book locked in his skull. He won't recite one to a sentry. He knows that rule too.
+Pull a knife on the one man in the fort who knows every clause, in broad daylight, under a manned parapet. No.
+Brann has read the standing orders. Now he lives in them.
+Brann peers over Edgar's thumb. "Standing order one. Precisely. Which is why my mouth stays shut."
+Not on Brann. Five minutes from now, he's going to be the most useful man at this gate.
+
+[board]
+This bell's verse, pinned out in the morning drizzle and already bleeding: "The light that is shared..." The rest has washed into the wood grain. Underneath hang the standing orders. One: the sentry shall not leave his post until relieved.
+
+[cart]
+Coffin seven, lashed square.
+Coffin seven on the cart bed, lashed for stores until the noon bell. His way inside, parked at arm's length.
+Not from his post, in daylight, with Brann ten paces off and the whole parapet awake.
+Edgar eyes the lashing. Brann eyes Edgar. The parapet eyes both of them. Not like this. Something has to pull their eyes away.
+Edgar bets the parapet is busy admiring the moor and starts working at the lashing.
+BRANN: Ordinance of the Ghoul, article five! Hands off the dead!
+
+[gatedoor]
+LOOK: Barred oak. At the noon bell it opens for stores, and for nothing else.
+Barred from inside until the noon bell.
+
+--- Place: pen3b ---
+The quarantine pen
+The pen gate stands open. The morning queue has already been cleared inside, leaving only Hobb to sit out the watch. He sits hunched on a crate beside the trough, cradling his bandaged hand. Behind the canvas, Wren's lamp burns and Wren's nib scratches.
+Back to the gate
+
+[hobb]
+LOOK: Private Hobb, waiting on the examiner with a bandaged hand and nothing to do but stare at it.
+Hobb shakes his head. "You keep it. Post it once you're inside."
+Edgar looks at his blade, then at the kid clutching his bandaged hand. No. Not him.
+Not on a frightened kid with a bandaged hand. He is not that far gone.
+
+[bell]
+LOOK: The iron pen bell. Ring it, and Wren bolts out of his tent while every helmet on the wall turns to stare.
+Ring it himself, and Wren charges straight at the man holding the handle. Much better if somebody else rings it while Edgar is elsewhere.
+
+--- Place: seam3b ---
+
+--- Place: stores3b ---
+The stores door
+
+==============================================================================
+BEAT 3C: ROUND THE WALL
+==============================================================================
+Hoisted, as stores
+TITLE: Seen, as lit
+CARD: Parker follows the book to the comma. He calls the lamp, calls the man beneath it, and fires once. Then he logs all three in the same crisp hand: "Lamp eight, lit. Man, in it. Man, down."
+BUTTON: Return to the edge of the light
+TITLE: Received, as undocketed
+CARD: Millman does not even bother calling the guard. He chalks "one man, no docket" into the stores book, rings for two porters, and processes Edgar like cargo: weighed, tagged, and locked in the cells beneath the east wall. By sunrise the tag carries his real name. The Stores Ordinance has no form for returning an unscheduled delivery.
+BUTTON: Return to before the knock
+TITLE: Examined, as patient
+CARD: Corus keeps hold of the wrist the whole time, the way a man keeps hold of a mooring rope, and is commended for it. Parker logs the rest from the wall walk: "Lamp eight, dark. Man, identified. Man, down."
+BUTTON: Return to before the coat
+TITLE: Hanged, as heretic
+CARD: The Keeper comes for the blessing and stays for the trial. It takes eleven minutes, most of them spent finding the right page. They hang Edgar from the stores hoist with his hand tied over his face, which the Keeper calls fitting and the storekeeper calls a waste of good rope.
+TITLE: Burned, as Shadow-Bound
+CARD: From forty feet up, a man under a lamp with his hand over his face has no face at all, only a shadow where one should be. Parker knows the Catechism, and he knows what wears a shadow for a face. He does not fire. He rings the bell, and the fort runs the Doctrine Procedure for the Shadow-Bound from step one, without rushing, all the way to the pyre.
+TITLE: Seen, as described
+CARD: Millman does not ring for the guard. He leans out of the hatch, takes Edgar's wrist in one fat hand, and holds the hatch lamp up to his face with the other. The description from the tent is pinned beside the stores book. It is a good likeness.
+Examination tent, first light. Escort "Morrow" proved shadow-bound by the shriving lamp. Torched the tent. Bare face observed by examiner, pen guard, and one detainee. Signed, Examiner-Confessor A. Wren.
+The gate, fourth bell. Gate sentry murdered on duty by an unknown man wearing Captain Vinson's patch. Subject is shadow-bound. Entered the dark at the wall foot and did not emerge on our side. Signed, Sgt. A. Pike.
+The lamp line stretches past posts five and six along the east wall, then drops into a dry ditch. Edgar follows it through the dark, a dead man behind him and his description drying in the ledger.
+Edgar tumbles into the east ditch at a sprint and flattens himself against the stone. Back on the road, Dunmore is no doubt writing the word "deserter" in spotless copperplate.
+Edgar vaults the pen rails through boiling smoke, bare face shielded in his hands, rounds the wall corner, and drops into the east ditch. Behind him, the tent burns neatly to the ground.
+The dry ditch tracks the foot of the east wall. A stone stair climbs to the parapet walk. Past the stair, lamp eight floods the final stretch before a timber ramp leading up to the stores door, where empty coffins go home.
+PARKER: Lamp seven, lit. Lamp eight, lit.
+High on the wall walk, a patrolman with a lantern calls each post as he passes, then halts above lamp eight to sweep the ditch below. Nobody crosses that pool of light unseen.
+Relight it with a shadow coiled inside? Even Edgar respects that particular rule.
+Already dead. The coat has suffered enough tonight.
+The blade can't reach the wick through iron and glass, and smashing a lamp head down here would echo to the barracks.
+More flame is the last thing this ditch needs.
+Edgar pulls the cork from the pyre oil and pauses. Oil on a lit lamp. He pushes the cork back in.
+Edgar flicks a splash of pyre oil across the lamp head from the rim of the light. The wick gulps it down and flares twice as bright.
+PARKER: Lamp eight, very lit.
+Edgar shrugs out of the dead man's coat one-armed, which takes longer than it should and looks worse, edges up to the light, and casts it over the lamp head like a hood.
+Edgar shrugs out of the dead man's coat, edges up to the light, and casts it clean over the lamp head like a hood.
+Hot glass hisses. Trapped beneath heavy wool, the flame chokes, coughs once, and dies. Thin smoke curls out the collar.
+He snatches the coat back before smoke gives him away. Warm through the lining, scorched black at the hem. He pulls it back on.
+PARKER: Lamp eight, dark.
+Parker drops the words like a gavel, marches to the end of the wall walk, sets his lantern on the parapet, and opens the lamp book. Dark lamps get logged before boots move.
+PARKER: Lamplighter! Lamp eight!
+At the top of the ramp, a bolt slams back. A docket scratches out. One man is chalked OUT.
+Nobody calls it from above. Nobody is left on the wall to call it.
+Up at the stores hatch, someone notices the ramp light die. A bolt slams back. A docket scratches out. One man is chalked OUT.
+An elderly man in a long oilskin shuffles down the ramp carrying a brass oil can, a rag tucked in his belt, and a brass mask bouncing on a strap against his chest. He mutters his pace count under his breath, then freezes dead at the bottom of the timber.
+The dark around lamp eight sits too heavy for night air. Something inside it has shape, and it is staring straight at him.
+CORUS: No. Oh, no. Shadow in the lamp. Not without the Keeper. Nobody lights a shadowed post without a Keeper's blessing!
+He sets the brass can down at the foot of the ramp as gingerly as powder, laying his docket flat across the lid.
+Then he scrambles back up the ramp faster than his knees approve. The brass mask swings wide, snags a railing post, and snaps its strap. It bounces down the boards and rolls right to the lip of the dark.
+CORUS: Parker! Parker! Shadow in eight!
+Above them, Parker snaps the lamp book shut. Two lanterns bob off down the parapet toward the chapel, bound for a Keeper, a blessing, and the paperwork authorizing both.
+CORUS: Parker? Parker! Where's the patrol?
+Silence along the stone. Corus hurries off along the inner walk instead, shouting for a Keeper.
+The ditch settles quiet. Edgar stands alone.
+She stands inside the black around lamp eight, hands folded neat, one stride from the fallen brass mask, smiling as though she placed it there herself.
+The shadow is welcome to lamp eight. Nobody will set foot near it now, which suits Edgar fine. Everything he wants lies at the rim: an oil can, a docket, and an old man's brass face.
+Then he spots Edgar: a soldier in a scorched coat beside a dead lamp, one hand clamped over his face.
+CORUS: You. Soldier. What's the matter with your face? Why are you hiding it from the Light?
+Corus decides Edgar is a fool. It is the kindest verdict anyone has passed on him all night.
+Then the old man looks past him, at lamp eight.
+CHOICE: Burns. The lamp in the tent went up.
+CORUS: Burned? Then what are you doing down a ditch, you great fool? Go and bother the surgeon.
+CORUS: At this hour? With what, a shovel?
+CHOICE: Make the sign of the Lamp.
+Edgar raises his free hand to the dead lamp, palm open, the way every child is taught. Every child is taught to use two.
+CORUS: Half a sign? That's how the Veilers... no. No, you're just a fool, aren't you.
+CORUS: Toothache? My old dad pulled his own with a hoist hook. Let's have a look.
+Before Edgar can step back, Corus hooks two oily fingers round his wrist and pulls. The old man is stronger than his knees.
+He looks at the face, then up the ramp at the description pinned beside the stores book, then at the face again.
+CORUS: Parker! Parker, it's him!
+CHOICE: "Let the unworthy veil their faces before the Lamp."
+Corus goes the colour of candle wax.
+CORUS: Where did you learn that? That's the Veilers' verse. They burned the Veilers' books in my grandfather's day, and hanged the ones who'd learned it by heart.
+CORUS: Parker! Parker! There's a Veiler in the ditch!
+The dark recoils a yard and waits. Nothing left at its edge that he needs.
+Edgar swings his lantern in a tight arc, eyes nailed to the dirt, just as he did at lamp four. The dark flinches back a yard from the moving flame.
+He grabs the brass mask by its snapped strap. The dark glides right back where it stood, completely unbothered. It has all night.
+Edgar opens his mouth, and the thing under his ribs answers before he can clamp his jaw.
+Up on the wall walk, Parker's lantern freezes. Then it pitches over the parapet, spinning end over end until it shatters on the ditch stones. Parker never follows it down. Nothing remains of him to fall.
+Edgar drops to one knee in the dirt. Up the ramp, the stores bell starts clanging.
+SAYS: Stores! Wall's gone quiet! Doctrine Procedure for the Shadow-Bound. Step one. Identify. Something down in the east ditch!
+Lanterns flood the top of the ramp, spilling yellow light down the timber.
+SAYS: Step two. Light the ditch. Every inch of it!
+A lantern starts down the ramp. Seconds from now, no dark will survive on this side of lamp eight except the sharp angle beneath the stair.
+SAYS: Step three. Restrain.
+He can no longer use anything.
+SAYS: Step four. Silence the voice.
+He can no longer talk.
+SAYS: Step five. Sentence. The hoist will do. Shorter walk.
+SAYS: Step six. Execute.
+One tight pocket of black remains under the stair angle. Still within reach.
+The lantern reaches the foot of the ramp, and light floods the angle under the stair.
+East ditch. Patrolman Parker, killed on the wall walk by the voice. Shadow-bound suspect not recovered from the ditch. Lamp eight, lit. Signed, Storekeeper J. Millman.
+Edgar throws himself sideways into the stair angle where the black sits deepest. Lanterns sweep the ramp and find bare stone.
+He refuses to look up. Something inside him snaps free and stays behind with her, cold and sharp as a pulled root.
+The lanterns retreat up the ramp. The stores bell clangs on, slows, and dies. Millman heard the voice. Nobody walks that parapet tonight.
+Something in Edgar has changed. It will not change back.
+TITLE: Hoisted, as stores
+CHOICE: They hang him from the stores hoist, since it stands closer than the gate beam and the Ordinance fails to specify which beam. Millman chalks him into the stores book under BACK, then rubs it out, because nobody ever signed him OUT.
+Parker is already gone down the wall.
+
+--- Place: ditch ---
+The wall ditch
+She still waits at lamp eight. Nowhere else she needs to be.
+Back along the line
+Edgar peers back down the lamp line. A single lantern marches steadily toward him; beneath it walks a corporal carrying a rifle and a manifest. Edgar stays put.
+Edgar creeps back up the line to judge how close the lantern has got.
+CORPORAL DUNMORE: Escort Morrow. Ordinance of the Ghoul, article seven. Deserters outside the walls are shot on sight.
+He reads the article aloud first, the sole courtesy the Ordinance extends.
+Nothing waits back past lamp seven except the ledger.
+Edgar toes the edge of lamp eight's pool. Above him, Parker's lantern swings toward the ditch. Edgar pulls back into shadow before the beam catches his boots.
+Edgar bets the patrolman is looking elsewhere and strides straight into lamp eight's light.
+Lamp eight, lit. Man in it. Man with no face.
+Lamp eight, lit. Man in it.
+
+[wall]
+LOOK: Dressed stone cut in coffin-sized blocks, mortar flush and seamless. Nothing wasted, least of all handholds.
+Smooth as headstone slate. No.
+Still a wall.
+
+[wallwalk]
+A stone walkway running behind iron railings along the east wall. Parker paces it with his lantern, pausing above lamp eight to stare down into the ditch.
+Empty parapet. For once, nobody peering over the stones.
+
+[parker]
+Parker logs the dark lamp with his lantern set on the parapet. Head down, pencil moving. Paperwork outranks vigilance.
+A patrolman carrying lantern, rifle, and lamp book. He calls each post aloud and lingers long above lamp eight.
+Call up from a ditch during a ghoul alert? Parker would listen closely, right up until he pulled the trigger.
+Parker stands forty feet up dressed stone. A soldier's knife falls slightly short.
+Nothing in his pockets reaches the parapet.
+
+[lamp7]
+LOOK: Wall bracket beside the stair. Lights bare stone, the bottom step, and nothing useful.
+Snuff lamp seven and Parker marches straight down those stairs to investigate. Lamp seven is not in his way.
+Iron-bolted to the stone by men who clearly did not trust the lamplighter.
+
+[stair]
+LOOK: Steep stone steps climbing to the parapet walk behind an iron rail. At the top wait Parker and half the garrison.
+March straight up to the man paid to shoot him? Pass.
+
+[stairdark]
+Dark by the stair
+LOOK: Deep black pooled where the stair meets the wall. The only unlit corner this side of lamp eight.
+Edgar stands in the shadow beneath the steps for a moment. Good dark, terrible exit.
+
+[lamp8]
+Dead iron post smelling of scorched wool. The dark around its base has started to thicken.
+Tall iron post with a clear glass lantern head, flooding every yard between the stair and the ramp. Right where the patrol likes to stare.
+Sunk deep into packed dirt. Not coming loose.
+The voice unmakes living things. It does not bother with lamp posts.
+
+[dark8]
+Dark at lamp eight
+LOOK: Too heavy for ordinary night. Corus saw a shadow; Edgar sees who waits inside it. Let it stay: while she stands there, nobody comes back to light the post. The brass mask lies right at its rim.
+Steel slices straight through it and leaves his wrist numb to the bone.
+Edgar keeps his teeth shut. Shadows remember voices.
+
+[shegra]
+LOOK: Shegra, standing calm in the black at lamp eight. She does not help and does not hinder. She only waits for him to reach in.
+Edgar says nothing. Speaking to her has never once worked out in his favour.
+SHEGRA: Hiding from me? I've seen it, Edgar. It isn't that bad.
+He does not touch her. One rule left, and he keeps it.
+He tried that, in the early years. She found it charming.
+
+[cache]
+Oil can and docket
+LOOK: Corus's brass oil can with his docket laid neatly across the top, resting just shy of the dark at the ramp's foot.
+One hand for the world and one for his face. The world will have to queue. Edgar gathers the can and the docket in three tries and a knee. One full measure inside, paperwork spotless. Dockets always are.
+Edgar scoops up the can and the docket. One full measure inside, paperwork spotless. Dockets always are.
+
+[brassmask]
+LOOK: Corus's brass mask, wide round eyepieces from an older pattern than army issue. It rests face-up on the lip of the dark, its broken strap trailing inside.
+Edgar reaches for the strap. Ice shoots up his fingers to the wrist and he snaps his hand clear. The strap sits in the dark, and so did his knuckles.
+Edgar darts his hand back in, faster, betting he can beat the cold.
+Edgar hooks the torn strap with the point of his knife and drags the brass clear without dipping a knuckle into the dark. He knots the leather tight. Good enough for one door.
+
+[ramp]
+LOOK: Timber ramp climbing to the stores door, where empty coffins return. Nothing crosses that threshold without a docket.
+
+[barrel]
+CHOICE: Jammed between two split staves is a lamplighter's tally sheet: lamps one through twelve, each ticked in a shaky hand. Blank on the reverse.
+LOOK: A stove-in cask dumped into the ditch and forgotten. Even this fort can't inventory everything. It only tries.
+Edgar raises his free hand to knock and stops. The hatch lamp hangs right beside the slot. Whoever opens it will want to see a face, and all he can show is a hand.
+MILLMAN: Docket. And take your hand off your face.
+Edgar does not.
+MILLMAN: Hands where I can see them. Both of them.
+Edgar has two hands and one face, and no way to show all three.
+Edgar knocks. A face like a bad-tempered ham fills the slot.
+Edgar carries plenty of stolen property, none of it a docket.
+MILLMAN: No docket, no door. Stores Ordinance, article one. Bring a docket, whoever you are.
+Edgar knocks again. The ham returns.
+EDGAR: I'm a delivery.
+MILLMAN: Nothing enters without a docket. Delivery without a docket is an unexplained delivery. Got a special shelf for those.
+Edgar raps the oak.
+MILLMAN: Docket says one measure, lamp eight. Where's the can? Can goes out with the man, can comes back with the man.
+Edgar knocks and lifts both docket and oil can into the glow. Millman's eyes shift from the paper, to the brass can, to Edgar's face.
+MILLMAN: That's army issue rubber. Corus has worn his old brass snout since before the army knew what masks were. Man'd come back barefoot sooner than swap it.
+Edgar mutters something about a busted strap and backs out of the lamp glow before Millman asks for a name.
+Edgar knocks, holding up can and docket, staring through Corus's brass lenses.
+MILLMAN: Corus! You hear that on the wall? The voice! Parker's gone. Just gone!
+EDGAR: Shadow. In eight. Didn't see a thing. Nobody did. Keeper. Parker said fetch the Keeper. No, the Keeper said. The lamp...
+Too many lies, pouring out too fast. He hears himself babbling and cannot shut it off.
+MILLMAN: Breathe, you old fool! Drop dead in my hatch and I'm stuck with the form.
+Millman holds the docket to the lamp. Edgar's fingers shake around the edge. The ink stays steady. The docket is in order.
+MILLMAN: Corus? Back quick.
+EDGAR: Shadow in eight. Can't light it. Need a Keeper.
+MILLMAN: Course there is. Course you can't.
+Millman squints over the docket, then licks his chalk stub.
+MILLMAN: Corus, one, back. One out, one back. Get inside before you chill the whole cellar.
+The heavy bar lifts. The door opens the width of an old man. Edgar slips through.
+Inside: stacked oil casks, empty coffins, confiscated gear, and the sharp reek of paraffin. The belly of a fort that never throws anything away.
+Sitting on the third shelf is a leather frame pack he knows better than his own reflection. A luggage tag hangs from the buckle: RAYMAN, E. CONFISCATED. HOLD FOR HARROWDON.
+Outside the open doorway, a single lantern bobs down the wall stair: an old man talking fast beside a Keeper.
+Outside the open doorway, two lanterns bob down the wall stair: an old man talking fast beside Patrolman Parker.
+Right behind them, another lantern marches steadily up the ditch: Corporal Dunmore, a rifle, and the description of a deserter.
+CORUS: Millman! Shadow in eight, I need the Keeper's...
+Millman stares at the old man on the stairs. He turns to his slate. He counts. One out. Two back.
+His hand shoots out for the stores bell.
+TITLE: End of the demo
+CAPTION: Beat 3C: Round the wall
+CARD: Edgar Rayman stands inside the fort, in the stores beneath the east wall, his own pack within arm's reach and the stores bell clanging behind him. One out. Two back. The fort is counting, and the fort never loses count.
+Hints used: [F.state.hintsUsed]. Pages found: [F.pagesFoundCount()] of [F.pageTotal()]. Endings found:
+of [F.endingsTotal()].
+Play Beat 3C again
+Start from Beat 1
+
+--- Place: stores ---
+The stores door
+Top of the timber ramp. A double loading door tucked under the stonework, fitted with a hatch and a bracket lamp. Beside it hangs a chalk slate split into two columns. Overhead juts a timber hoist with a rope knotted in the fort's favourite loop.
+Down the ramp
+
+[door]
+LOOK: Heavy oak bound in iron, barred from inside. Empty coffins enter here, lamp oil leaves here, and every soul crossing the threshold gets chalked on the slate.
+Oak, iron, and an inside bar. Scraping at it with a knife would only add a chalk line: one blade, OUT.
+
+[hatch]
+Storekeeper Millman framed in the hatch: wire spectacles, mutton chops, and a chalk stub tucked behind one ear.
+An open hatch slot with yellow light behind it. Whoever stands inside sees everything the bracket lamp catches.
+Jab a knife through the hatch? He'd only scratch the slate.
+Millman holds the bar on the other side. Unmake him, and this door stays sealed till spring.
+
+[hatchlamp]
+LOOK: A bracket lamp bolted beside the hatch so Millman can inspect every face that knocks.
+Smother the storekeeper's own lamp under his nose? He'd come boiling out with porters.
+
+[board]
+OUT: Corus, 1. BACK: Corus, 1. The columns balance. For the moment.
+Chalked under OUT: "Corus, 1." Under BACK: blank. Every soul signed out gets signed back. Painted across the header: NOTHING IN WITHOUT A DOCKET.
+A wooden slate ruled into OUT and BACK, both wiped clean. Painted across the top: NOTHING IN WITHOUT A DOCKET. EVERY MAN OUT IS COUNTED BACK.
+
+[hoist]
+LOOK: A hoist beam projecting over the door, iron pulley fitted, rope ending in a knot nobody ties for oil casks.
+He keeps his hands off the rope. Hempen loops in this fort have a habit of finding necks.
+Better left hanging empty.
+
+[casks]
+CHOICE: Stencilled across the staves: PYRE OIL, SIGNED FOR. Wedged beneath an iron hoop sits a blank requisition slip. Edgar pockets it, unsigned.
+LOOK: Oil casks stacked ready for storage, each one sporting a nailed docket.
+
+[coffins]
+LOOK: Empty pine boxes stood upright against the stone, waiting their turn inside. Coffins untouched by the dead return to stores, provided they bring a docket.
+Climb into another coffin and wait for porters? Even pine needs paperwork, and he already tried that stunt once tonight.
+
+[stair]
+LOOK: The stone stair climbing to the wall walk. Corus and Parker went up that way, and they'll be coming back down with a Keeper.
+March straight up into Corus, Parker, and a Keeper? Not tonight.
+
+--- Place: inside ---
+
+==============================================================================
+ITEMS
+==============================================================================
+Soldier's knife
+NOTE: Standard-issue steel, lifted from a soldier who had no further use for it. Dull near the heel, sharp enough at the point.
+CHOICE: In the inner breast pocket of the dead man's coat lies a folded sheet of letter paper, unwritten. He meant to write someone. Edgar takes it and does not ask who.
+A dead man's wool coat. Tight across the shoulders. Captain Vinson's company patch is stitched to the left sleeve, and Edgar has chosen not to dwell on it.
+The hem is scorched now, from lamp eight, and it smells of it.
+[base] The wool feels colder than it did. Or he does.
+Gas mask (not his)
+NOTE: Not his own. His sits inside the fort in an evidence locker, accumulating paperwork. This one fits well enough, and keeps his face his own business.
+Not at the gate, with the examiner ten yards off, and the whole wall awake.
+Not in the light of the storekeeper's hatch lamp.
+He is wearing the brass one now. One borrowed face at a time.
+Out here, with nobody watching, he could take it off. He would only have to put it back on.
+Sentry's lantern
+NOTE: Battered tin and soot-streaked glass, nearly dry. Like its previous owner, it waited too long for relief.
+Ghoul alert notice
+NOTE: BY ORDER OF COMMANDER L. RUNDLE. GHOUL ALERT. A mob has been sighted on the Millhaven road. Until this alert is lifted, no soldier shall remove his gas mask outside the walls, for any reason, before any officer. Crisp ink, neat signature. Edgar folds it carefully. "For any reason" is worth keeping.
+Burial manifest (copy)
+Signed "Pte. Morrow" in Edgar's best forgery of an honest man.
+Signed with a wet smudge that used to be "Rayman" and is now officially "Morrow," initialled "E. M." Edgar folds the smudge to the inside.
+Signed "Pte. Morrow," right beneath a neat strike through somebody else's name.
+Seven dead from Captain Vinson's convoy. Six names, one line reading "missing, presumed." Coffin seven: empty, to match the record. Footnote: "Coffins that have not touched the dead return to stores."
+NOTE: A palm-sized round glass set in brass, stamped with the lamp in its ring of rays. Held to dead lips, it ought to stay clear. Edgar has decided not to test it on himself.
+Ghoul's nail
+NOTE: Two inches of curved, blackened horn, stiff with grave clay. Even Keeper Wicker couldn't blame this on a soldier's knife.
+Hobb's letter
+NOTE: Hobb's letter home, in Edgar's hand, on the back of the burial manifest. Six lines. Hobb rejected four drafts for making him sound brave.
+NOTE: Crisp block letters on stiff card: "One measure, lamp eight. OUT: Corus. J. Millman." Nothing enters without a docket, and this one is spotless.
+Lamplighter's oil can
+NOTE: Long-spouted brass can holding one measured charge of lamp oil. Signed out, so it must come back in.
+Brass gas mask (Corus's)
+NOTE: Heavy brass snout with wide round lenses, older than standard issue. The leather strap is knotted where Edgar patched it. Smells of paraffin and an old man's beard.
+Already on. Fits like somebody else's life.
+Swap masks right under Millman's hatch lamp? Not with this face. Head down the ramp into the dark first.
+In the dark of the ditch, Edgar trades Morrow's rubber for Corus's brass and knots the broken strap tight. Two stolen faces in one night. A personal best.
+Edgar pulls Corus's brass mask over his face and knots the patched strap behind his ears. His own face is back off the market.
+Flask of pyre oil
+NOTE: One tin flask, signed for. Heavy with tar and tallow. It smells like every pyre he has ever stood beside, which is too many.
+NOTE: Use the voice where anyone can see, and the fort triggers the Doctrine Procedure for the Shadow-Bound. They execute it step by step and never rush. Early in the routine, a lamp always slips and opens a gap of dark. Reach it, and he escapes. The voice has never killed him yet, but it only answers once per run; after that, it is spent.
+The Vinson lie
+NOTE: Out on the road, Edgar told the wagon guards he was Captain Vinson's courier. It held up for almost a minute. Still the best credential he owns.
+Shadows hate moving light
+NOTE: Shadow creatures recoil from a moving flame. Stop swinging, and they creep back in. Every night-shift man learns this, or stops working nights.
+Half a verse
+NOTE: This bell's verse on the gate board, half dissolved by drizzle: "The light that is shared..." Brann will know the rest. Brann knows all of them.
+NOTE: Tonight's password is the Verse of the Day. Sergeant Pike posts it on the gate board, right under the ghoul notice.
+Empty coffins go back inside
+NOTE: Coffins that have not touched the dead return to stores, inside the fort, under the east wall. Coffin seven is going home. Edgar intends to share the ride.
+The Diggers' Rota
+NOTE: Article four: diggers mind the cart until the all-clear. Article six: at any ghoul sign, diggers pull back to the fence and wait for the Keeper. Article nine: fifteen minutes of break after unloading, currently on its second run.
+The Catechism of the Risen
+NOTE: By three signs shall the risen be known: the breath that will not cloud the glass, the hand that claws from within, the cut that does not bleed. Every child learns it. Edgar is learning it again tonight, much too late.
+Counted with the dead
+NOTE: Book of Vigils, nine, two: the escort is counted with the dead until the pyre is lit. Edgar has kept worse company.
+The lamp book
+NOTE: The east-wall patrol calls every lamp as he walks. Any dark post goes straight into the book, bringing the lamplighter down from stores.
+A shadowed lamp
+NOTE: Nobody lights a shadowed post without a Keeper's blessing. Corus won't go near lamp eight now, and neither will anyone else until clergy arrives.
+The Stores Ordinance
+NOTE: Painted above the stores slate: NOTHING IN WITHOUT A DOCKET. EVERY MAN OUT IS COUNTED BACK. Millman lives and breathes those two columns.
+Today's verse
+NOTE: "The lamp that is tended does not fail." Book of Vigils, three, four. Edgar doesn't believe a word of it. He will recite it anyway.
+Gate sentry standing orders
+NOTE: GATE SENTRY STANDING ORDERS. 1. The sentry shall not leave his post until he is relieved. 2. Exception: a sentry may leave his post to escort the dead of his own company. 3. Every lamp on the lamp line shall be lit at every bell. The sergeant shall count them. 4. The sentry shall sign every manifest that passes the gate. 5. No dead shall pass the walls (Ordinance of the Ghoul, Article 1). Signed, Sgt. A. Pike.
+
+==============================================================================
+THE NOTEBOOK AND THE LEDGER
+==============================================================================
+
+AIM: Get past the sentry. He wants a password.
+Men on night watch like to complain. Let him.
+Ask the sentry about his shift. He knows where the password is posted, even if he can't read it.
+Talk to the sentry and choose "Long night?"
+
+AIM: Read the verse hidden under the ghoul notice.
+The verse is on the notice board, glued behind the ghoul alert.
+Fingers won't lift wet glue. Something with an edge will.
+Choose Use, click the Soldier's knife in Items, then click the notice board.
+
+AIM: Give the sentry the password.
+He has the verse now. Give it to the sentry.
+Talk to the sentry again.
+Talk to the sentry and recite "The lamp that is tended does not fail."
+
+AIM: Get inside. For now, he is the sentry, so work the post.
+Read the standing orders the sentry handed over. They are in Orders.
+The orders mention a lamp line that must stay lit.
+Walk left, to the lamp line.
+
+AIM: Drive the shadow back from lamp four.
+He knows how shadows behave around fire. Check Facts.
+Shadows pull back from moving light, and he is holding a lantern.
+Use the sentry's lantern on the shadow. If she breaks his focus, try again.
+
+AIM: Find oil for lamp four.
+No oil out here on the wall. Check what has pulled up at the gate.
+Head back to the gate.
+Walk right to the gate and look at the cart waiting there.
+
+AIM: Get oil from the coffin cart.
+The driver has pyre oil, and a manifest waiting for the sentry's signature.
+Sign the manifest first, using a name the driver cannot disprove.
+Talk to the driver, choose "Sign the manifest." and sign as Pte. Morrow.
+
+AIM: Talk the driver out of some pyre oil.
+The driver says the oil belongs to the pyre. Around here, you beat a rule with a bigger rule.
+Check the standing orders for the rule on lamps.
+Talk to the driver, ask for oil, and quote standing order three.
+
+AIM: Light lamp four.
+He has oil, and the shadow has backed off.
+Lamp four's well is dry. Fill it.
+Walk to the lamp line and use the flask of pyre oil on lamp four.
+
+AIM: Twelve lamps lit. Report to the gate and account for the patch on his sleeve.
+Someone will check the lamp count, and spot Vinson's patch.
+Talk to the sergeant at the gate. He wants an answer for the patch.
+Talk to the sergeant and use the Vinson lie: "I'm Captain Vinson's courier."
+Used the voice at the gate and slipped through the shadow. The fort has his description.
+Learned the password is the Verse of the Day.
+Peeled off the ghoul alert notice and read the verse underneath.
+Gave the password and got drafted onto gate watch by mistake.
+Found lamp four dead, with Shegra waiting beside it.
+Drove the shadow back with the lantern.
+Signed the manifest as Edgar Rayman by reflex, and smudged it into Morrow.
+Signed the manifest as the sentry, bluffed badly, and re-signed as Pte. Morrow.
+Signed the burial manifest as Pte. Morrow.
+Cited standing order three to pry a flask of pyre oil from the driver.
+Lit lamp four. Twelve lamps, twelve lit.
+
+==============================================================================
+THE NOTEBOOK, BEAT 2
+==============================================================================
+
+AIM: Follow the cart to the gate, or break for the wall.
+The cart heads straight for the gate, where Edgar gets stuck back on sentry duty.
+The east wall sits across the stubble, with the stores beneath it. Dunmore does not forgive deserters.
+Follow the cart to argue past the examiner, or run for the east wall to slip around to the stores.
+
+AIM: Convince the examiner to examine him.
+Wren refuses to examine sentries on duty. Edgar has to prove he isn't the sentry.
+His standing orders state when a sentry leaves his post.
+Talk to Wren and quote standing order two. It lets a sentry leave his post to escort the dead, and nobody relieved him of the escort.
+
+AIM: Do not burn.
+Lying still is an option. Not a good one.
+LYING STILL IS AN OPTION. NOT A GOOD ONE.: Knocking and talking won't stop a man holding a form.
+
+AIM: Make a new chance before dawn.
+Dunmore is counting. Three wrong tries and the vigil ends at the fence. (Or tell Dunmore he will stand vigil until dawn, and walk back with the cart.)
+The diggers have a rule about the cold. Or a real ghoul sign, from the old graves, would empty the cart again.
+Ask the diggers about the cold night, then ask Wicker for the Last Word. Or drive the ghoul's nail into coffin seven. Either way, do not kneel.
+
+AIM: Find a better use for the vigil than standing in it.
+Coffin seven isn't staying in this field. Find out where it goes.
+Check the footnote on the manifest, or ask Dunmore about the schedule.
+Look at the burial manifest in Items, or ask Dunmore why coffin seven is going back.
+
+AIM: Get into coffin seven without anyone seeing.
+Count the eyes on that box: two diggers parked on it, a corporal, and a Keeper.
+The diggers live by a rota, and the Keeper runs by the Book. Talk to both.
+Ask the diggers about ghouls, and ask Wicker what happens now.
+
+AIM: Give the diggers a ghoul sign.
+He needs to know what counts as a ghoul sign. Ask the man who burns them.
+One of the three signs can be faked with a blade. Or found for real, in the old graves.
+Use the soldier's knife on coffin six.
+
+AIM: Fetch the Keeper's glass.
+Wicker isn't allowed to leave the dead. Edgar can enter the shed on a technicality.
+Ask Wicker if he needs a hand, then go into the shed.
+Take the brass glass from the mirror case inside the shed.
+In the shed, pick up the rat that guards the mirror case, and mind its teeth. Then take the brass glass.
+
+AIM: Start the Breath Rite once the cart is clear.
+The rite puts every eye on the ground.
+Wicker won't start while anyone is eating on a coffin.
+With the diggers at the fence, use the prayer mirror on Wicker. Then don't kneel.
+Learned that coffin seven rides back inside the fort.
+Learned the Diggers' Rota.
+Learned the Catechism of the Risen from Keeper Wicker.
+Got into the shed by being counted with the dead.
+Took the prayer mirror from Wicker's shed.
+Took a nail from the ghoul in the old graves.
+Cut by a risen ghoul in the old graves. The examiner's tests will be far harder.
+Used the voice in the old graves. Shegra came.
+Gouged a ghoul sign into coffin six with the knife.
+Drove a real ghoul's nail into coffin six.
+Knelt through the whole rite. The fire was lit without him.
+Drove the ghoul's nail into coffin seven, and made the Keeper pray again.
+Stood vigil until dawn, and went back to guard the gate.
+Cleared the diggers off the cart.
+Hid inside coffin seven during the Breath Rite.
+Swiped back the glass, and talked himself onto the pyre without uttering a word.
+Climbed off a lit pyre in front of four witnesses.
+Used the voice at the burial ground and hid with the dead. The dead man wasn't finished with him.
+Used the voice in the shed and crashed into the ossuary. Lost everything but the knife.
+
+==============================================================================
+THE NOTEBOOK, BEAT 3
+==============================================================================
+
+AIM: Watch and learn the tests.
+Wren is walking straight through the whole routine.
+WREN IS WALKING STRAIGHT THROUGH THE WHOLE ROUTINE.: Eyes, wound, lamp.
+Wait for Wren to finish examining Hobb.
+
+AIM: Keep the mask on through the eye check.
+Wren orders masks off for the eye check, unless a ghoul alert is posted.
+He dropped the ghoul alert in the ossuary. Anything patrols recover ends up in the evidence crate.
+Grab the notice from the evidence crate through the rails, then nail it to the notice post in the pen.
+He peeled a ghoul alert off the gate board last night. It is still folded in his pocket.
+Use the ghoul alert notice on the notice post in the pen.
+
+AIM: Find a witness for the claw marks on his hand.
+Every wound requires a living witness. Only one other man shares this pen.
+Hobb wants a favour before he lies for anyone, and he can't hold a pencil.
+Ask Hobb about his hand, then offer to write his mother.
+
+AIM: Get the patrol report on his wrist struck out.
+A log entry can only be struck by the man named as witness.
+Hobb can scratch a mark left-handed, but a mark needs a witness, and the guard wants his own form signed.
+Ask Hobb to strike the report, ask the guard to witness his mark, and sign the guard's shift slip as Morrow.
+
+AIM: Keep the shriving flame from leaning toward him.
+The lamp's shadow bends toward him through the tent wall. Something needs to push the flame back.
+The back of the tent sits right outside the pen rails, held down by rope ties. Cold wind bends a flame.
+Use the knife on the tent ties. Cut until the shadow stops leaning toward him: one tie, plus one more for each time he used the voice.
+As ready as he's going to be.
+Wren told him to ring when ready.
+Ring the hand bell in the pen, or tell the guard he's ready.
+Watched Hobb's examination: eyes, wound, lamp.
+Posted the ghoul alert in the pen. Masks stay on.
+Wrote Hobb's letter home. Hobb will swear to cart iron.
+Got the patrol report struck with a mark, a witness, and a witness for the witness.
+on the tent wall.
+
+==============================================================================
+THE NOTEBOOK, BEAT 3B
+==============================================================================
+
+AIM: Get relieved of the sentry post.
+Standing order one: the sentry does not leave his post until relieved. Whoever gives the sentry the verse becomes his relief.
+Brann knows every verse in the Book and refuses to recite one to a sentry. He cannot bear hearing a verse butchered, though. The board has half of this bell's.
+Read the notice board, then talk to Brann and finish the verse wrong.
+
+AIM: Make the whole gate look the other way.
+In daylight, both the parapet and the new sentry have a clear view of the cart. Something has to turn their heads.
+The pen bell brings Wren out at a sprint, and every eye follows him. Hobb sits right beside it, and Hobb wants a favour first.
+Walk to the pen, write Hobb's letter, then ask him to ring the bell when he sees you at the cart.
+
+AIM: Get into coffin seven.
+Hobb is watching for him by the cart.
+Step up to the cart and give Hobb the signal.
+Use the cart.
+Read half of this bell's verse on the gate board. Drizzle took the rest.
+Baited the verse out of Brann with a bad quote. Brann is sentry now.
+Wrote Hobb's letter home. Underlined alive.
+Hobb agreed to ring the pen bell when he sees Edgar at the cart.
+
+==============================================================================
+THE NOTEBOOK, BEAT 3C
+==============================================================================
+
+AIM: Draw the lamplighter out of stores.
+Nobody walks the wall now, but the stores door demands a docket, and dockets walk out with the lamplighter.
+The lamplighter only comes down for a dark post.
+Use the coat (stolen uniform) on lamp eight.
+
+AIM: Get past lamp eight without the patrol spotting him.
+Lamp eight floods the stretch to the ramp, and Parker watches every inch of it. That light has to die.
+A knife can't reach the wick through glass, but heavy wool draped over the head will choke it.
+Use the coat (stolen uniform) on lamp eight from the edge of the light.
+
+AIM: Collect what Corus dropped.
+Corus set his gear down at the foot of the ramp before bolting.
+The can and docket sit just outside the dark.
+Pick up the oil can and docket at the foot of the ramp.
+Millman knows Corus on sight. Corus doesn't wear army rubber.
+Under a ghoul alert, knocking bare-faced gets you logged as a ghoul before anyone opens the door.
+
+AIM: Find a face Millman will open the door for.
+Corus dropped his brass mask on the rim of lamp eight's dark. Bare fingers don't come back out of that black, but steel or moving flame can handle it.
+Use the brass mask on Edgar himself.
+Hook the brass mask out by its strap with the knife, or push the dark back with the lantern. Then use the mask on Edgar himself.
+Hook the brass mask out by its strap with the knife, then use the mask on Edgar himself.
+
+AIM: Bluff past the hatch as the lamplighter.
+Millman works the hatch at the top of the ramp.
+Brass mask, oil can, docket. One out, one back.
+Knock at the hatch: talk to it, or use the docket on it.
+Used the voice on Parker and slipped into the dark under the stair. Millman heard it.
+Smothered lamp eight with the coat. Hem is scorched black.
+Watched Corus come down for the lamp and bolt from the dark inside it.
+Claimed Corus's oil can and docket.
+Hooked Corus's brass mask out of the dark with the knife.
+Put on Corus's brass mask.
+
+==============================================================================
+DEATHS
+==============================================================================
+Kicked, as provoked
+Assault, as charged
+Ash, as volunteered
+Interred, with affection
+Lit, out of order
+Unmasked, as identified
+Bayoneted, as drilled
+Taken, as unlit
+Fuelled, as issued
+TITLE: Kicked, as provoked
+One iron shoe catches Edgar square in the sternum and puts him flat in the mud. Dunmore records the fatality as "misadventure, equine." It is the first opinion the horse has offered in eleven years of service, and both diggers call it a fair one.
+A hind hoof lifts Edgar clean off the road and plants him against the gate he came to breach. Dunmore enters it as "misadventure, equine, at the gate, in harness." The horse returns to staring at nothing. Point made.
+BUTTON: Return to before the horse
+TITLE: Assault, as charged
+The guard does not fire. He blows one long note on his whistle and stands back while the pen fills with soldiers. Wren enters the cause of death in the wound log before it happens, to save time. They hang Private Morrow from the gate beam at full light, fully examined.
+The charge takes Dunmore four lines to write and the diggers four seconds to settle. Private Morrow goes back to the fort after all, lashed to the tailboard. They hang him from the gate beam at dawn, a short walk from where he started and a long way from where he meant to be.
+Pike recites every clause from memory while two soldiers pin Edgar in the mud. They hang him from the gate beam at dawn. He finally makes it under the arch, just not past it.
+BUTTON: Return to before the knife
+TITLE: Ash, as volunteered
+CARD: The flames take his sleeve, then the rest of the coat. By morning Dunmore has amended the manifest to seven, with a neat footnote: "Escort entered the pyre unprompted. No form required." Wicker blesses the ash twice, just to be thorough.
+BUTTON: Return to before the fire
+TITLE: Interred, with affection
+CARD: Plot nine closes over both of them. At first light Wicker finds the clay neatly mounded, with two pairs of fingers tangled at the crest like old friends. He enters them in his ledger on a single line, saving paper.
+BUTTON: Return to the old graves
+TITLE: Lit, out of order
+CARD: Because the Doctrine cannot prove the six were dead before they burned, it logs them as six souls of unknown status and Private Morrow as the man responsible. They hang him at dawn. Before they bury him, Wicker holds his glass to Edgar's lips to be certain. It stays clear, the first thing to go right for Edgar all night.
+BUTTON: Return to before the lantern
+TITLE: Unmasked, as identified
+Wren does not look at the eyes at all. He looks at the face, then at the circular pinned inside the wound log, then back at the face. "Not a ghoul," he writes. "Worse." The guard marches Edgar Rayman through the gate at last, in irons, to the cells, where Commander Rundle already keeps a chair for him.
+The sketch matches in every particular. Dunmore enters the arrest in his neatest hand and sends a digger running for the fort before the fire dies down. The mask returns to stores, tagged "Morrow (not Morrow)."
+Pike knows that face from the Commander's circular. He writes "Rayman, E." in the gate log in neat block capitals and has him marched straight to the cells. Edgar's own mask stays locked in the evidence room inside the fort. The borrowed one goes back to stores.
+BUTTON: Return to before the mask
+TITLE: Bayoneted, as drilled
+CARD: The sentry writes his first incident report with shaking fingers and spells "bayonet" three different ways. Sergeant Pike corrects every spelling and commends the footwork. The gate stays barred. It was never going to open for a knife.
+TITLE: Taken, as unlit
+The shadow folds over him without a sound, and the dark at lamp eight widens by one man. Shegra watches from inside it and does not blink. When the Keeper comes to bless the lamp, he finds a scorched coat and a brass mask at the foot of the post, and Millman logs them into stores as "found, owner unlit."
+The shadow folds over him without a sound, and the dark gap at lamp four widens by one man. Somewhere inside it, Shegra watches and does not blink. At dawn the lamplighter finds a coat, a mask, and a lantern, and logs them into stores as "found, owner unlit."
+BUTTON: Return to before the shadow
+TITLE: Fuelled, as issued
+CARD: Because the flask was signed for, Dunmore logs the loss as "consumed by the gate sentry, contrary to purpose." Lamp four stays dark. The fort buries Private Morrow whole, at considerable annoyance, since the Ordinance forbids putting a man soaked in pyre oil anywhere near a pyre.
+BUTTON: Return to before the flask
+He thinks better of it. For now.
+He thinks better of it. For now.
+Edgar weighs the knife, then the horse. The horse is the only soul in this field that has done nothing to him.
+Edgar steps behind the horse to test whether it will notice.
+The horse notices.
+The horse stands slack in its traces, too tired to flinch. Edgar suspects even apathy has a line you should not cross.
+Edgar steps beside the shafts to find that line.
+He finds it.
+Tully wears nine iron rings and digs graves for a living. Edgar keeps the blade tucked away.
+Brann carries a pencil behind each ear and would tally every stab wound before hitting the ground. Edgar leaves the knife alone.
+Edgar looks at the knife, then at the corporal. Dunmore turns a page of the manifest without looking up. Somehow that is worse.
+Edgar steps in with the blade low. He never finishes the stride.
+Assault on the vigil with a blade. In full view. Restrain him.
+Sergeant Pike carries himself like he has broken up a hundred knife fights and never bled in one. Edgar keeps the blade tucked away.
+Dunmore sits high on the box with his manifest, well out of reach. Even if Edgar climbed up, the corporal would make him sign for the step.
+Edgar moves with the knife. He gets one stride.
+Assault on a soldier of the fort, at the gate, with a blade, before witnesses. Standing Order One. Seize him.
+Edgar moves toward the cart with the knife low. Dunmore does not flinch; his left hand yanks the cart bell.
+Assault on a Doctrine corporal, at the gate, with a blade. Postern guard!
+Wicker is the only soul tonight who has called him "my boy" and meant it. The knife stays on his belt.
+Oh, is that for me, dear boy? How lovely. I have no use for a blade, of course, but I shall treasure the thought.
+Edgar leans toward the stack. The heat stops him a stride out. Definitely on fire.
+Something bright catches in the coals: a coffin handle, a coin, or nothing at all. Edgar decides he is fast enough to grab it.
+He is not fast enough.
+Edgar extends a gloved hand, palm down, slow and soothing. The ghoul snaps at his knuckles. He jerks back and counts all five fingers twice.
+Edgar tries again, gentler this time. Soft voice, steady hand. Every half-wild dog he ever met came round in the end.
+The ghoul catches his wrist with both hands and pulls.
+Edgar holds the lantern near the oiled pine. One flick of the wrist and the stack goes up early, taking his only clean chance at coffin seven with it.
+Edgar decides a fire now beats waiting for one later.
+The oiled corners catch with a dry roar. Wicker drops his ledger.
+Oh! Oh dear me, no! They haven't had the glass!
+Burning the dead before the Breath Rite. Ordinance of the Ghoul, Article Two. That is a capital offence, Private.
+Edgar's thumb catches the mask strap. Twenty yards away sits a tent built for inspecting faces. He leaves the rubber where it is.
+Dawn air, finally. Edgar pulls the mask clear and gulps it down.
+PEN GUARD: Mask off in the pen! Examiner, you'll want this one!
+Wren steps out wiping ink from his fingers, takes one look at Edgar's bare face, and goes completely still.
+Edgar's fingers brush the mask strap. Behind this glass is a face on the Commander's wanted list in three jurisdictions. He leaves the strap alone.
+The mask is stifling, the wind is sharp, and nobody has looked his way in an hour. Edgar pulls it off for one clean breath.
+Private Morrow. Your face.
+Dunmore flips open the inside cover of his manifest, where a Harrowdon wanted circular is pinned flat. He reads the sketch slowly. Then he looks back at Edgar.
+Edgar's thumb catches the mask strap. Then he remembers the notice on the board: no soldier shall remove his gas mask outside the walls, for any reason, before any officer. His own face counts as a reason.
+The mask is hot and the night drags on. Edgar tugs it clear for one breath of cold air.
+A shout goes up at once: breach of the Ghoul Alert. The postern bangs open, and Sergeant Pike marches out with a lantern, already quoting the Ordinance. Then the beam hits Edgar's face, and Pike stops mid-sentence.
+Edgar glances at the knife. A man with a rifle and a rulebook beats a man with a knife and a bad plan.
+Edgar bets the rulebook is the slow part, and lunges with the blade low.
+The sentry's bayonet comes up crisp and level, straight out of the drill manual, for the first time in his life.
+Cold shoots up to his wrist before he jerks back. No.
+Edgar reaches back into the dark, slower, to see how far the cold runs.
+It runs all the way.
+Edgar twists off the cap and sniffs. Tar, tallow, and the ghost of a pine forest. He screws the cap back down.
+Edgar has choked down worse rations in the field. He tips the flask for one careful sip, just to see what the fuss is about.
+The fuss is about the oil.
+
+==============================================================================
+ENDINGS: HOW TO FIND EACH ONE
+==============================================================================
+HINT: Use the voice at the gate. When the dark gap opens, do nothing.
+HINT: When the cart corporal asks for a signature, try honesty.
+HINT: The sentry learned one drill properly. Bring the knife to him, twice.
+HINT: On the lamp line while lamp four is dark, reach into the shadow with an empty hand, twice. (Beat 3C has a dark just like it.)
+HINT: Pyre oil is meant for lamps, not stomachs. Use the flask on Edgar himself, twice.
+HINT: Even a tired cart horse keeps working hind legs. Try the knife on the horse, twice. (Gate or burial ground.)
+HINT: Knives are for rope and canvas. Doctrine soldiers take them personally. (Any beat.)
+HINT: Something followed Edgar out of the pines. Follow it back in, twice.
+HINT: Once Edgar becomes the sentry, walk down the road anyway, twice.
+HINT: The mask is the entire disguise. Use it on Edgar himself in company, twice. (Any beat.)
+HINT: Use the voice at the burial ground. When the chance to hide opens, do nothing.
+HINT: Use the voice on the rat in the Keeper's shed. When the floor weakens, do nothing.
+HINT: The fire waits for the Breath Rite. Touch the lantern to the pyre early, twice.
+HINT: Something bright glints inside the burning pyre. Reach for it, twice.
+HINT: Hidden in coffin seven, leave the Keeper's brass glass on the lid when they come to lift it.
+HINT: Hidden in coffin seven during the search, speak up.
+HINT: Inside coffin seven on the embers, lie still and trust the paperwork.
+HINT: The ghoul in the old graves has a loose nail. Reach in bare-handed to pull it.
+HINT: The escort stays with his dead. Take the Fort road anyway, twice.
+HINT: Under the Keeper's shed, raise the sentry's lantern toward the far shelves, twice.
+HINT: Alone in the Keeper's shed, open the trap door, climb down, and walk into the dark, twice.
+HINT: On the road at dawn, a patrol passes in the mist. Call out to it, twice.
+HINT: Every stray dog comes round eventually. Try patting the ghoul empty-handed, twice.
+HINT: Enter the examination with nobody willing to vouch for Edgar's hand.
+HINT: Face the shriving lamp with no draught in the tent. When the chance opens, do nothing.
+HINT: Use the voice inside the pen. When the ledger asks for a name, do nothing.
+HINT: The pen rails look easy enough to vault. Try climbing them, twice.
+HINT: Quarantine has a gate. Walk out through it, twice.
+HINT: Take a drink from the shared pen trough, twice.
+HINT: While Parker watches from the parapet, walk straight into lamp eight's light, twice.
+HINT: Knock at the stores hatch without a docket, twice.
+HINT: Back on sentry duty at dawn, walk away from the post, twice.
+HINT: Bolt for the east wall at dawn, then walk back up the lamp line, twice.
+HINT: Use the voice in the wall ditch. When the shadow under the stair opens, do nothing.
+HINT: With no mask on, tell the lamplighter you have a toothache.
+HINT: With no mask on, answer the lamplighter with scripture. Pick the verse about veils.
+HINT: With no mask on, walk into lamp eight's light while Parker watches, twice.
+HINT: With no mask on, knock at the stores hatch, twice.
+HINT: Once relieved, try to break into coffin seven while everyone is watching, twice.
